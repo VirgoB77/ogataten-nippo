@@ -9,13 +9,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：4,794KB）",
   "review_from": "2025-04-01",
   "review_to": "2025-08-01",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/maxvalutoyotomi.pdf"
   ],
@@ -25,7 +20,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -37,13 +35,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：6,617KB）",
   "review_from": "2025-05-16",
   "review_to": "2025-09-16",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/kosumosunishinomiyaimadu.pdf"
   ],
@@ -53,7 +46,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -65,13 +61,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：9,011KB）",
   "review_from": "2025-06-13",
   "review_to": "2025-10-14",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/supercentertrialhimejisigoucyou.pdf"
   ],
@@ -81,7 +72,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -93,13 +87,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料1（PDF：9,991KB） 資料2（PDF：7,839KB） 資料3（PDF：5,863KB）",
   "review_from": "2025-06-17",
   "review_to": "2025-10-17",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/zagzagkakogawakitazaike1.pdf",
    "https://web.pref.hyogo.lg.jp/ks21/documents/zagzagkakogawakitazaike2.pdf",
@@ -111,7 +100,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -123,13 +115,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：8,426KB）",
   "review_from": "2025-06-17",
   "review_to": "2025-10-17",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/ottominamiashiyahama.pdf"
   ],
@@ -139,7 +126,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -151,13 +141,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：163KB）",
   "review_from": "2025-03-21",
   "review_to": "2025-07-22",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeonmall_inagawa.pdf"
   ],
@@ -167,7 +152,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -179,13 +167,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：595KB）",
   "review_from": "2025-03-21",
   "review_to": "2025-07-22",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/hankyu_nishinomiya_gardens.pdf"
   ],
@@ -195,7 +178,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -207,13 +193,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：72KB）",
   "review_from": "2025-04-08",
   "review_to": "2025-08-08",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/akurosuplazasandawoodytown1.pdf"
   ],
@@ -223,7 +204,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -235,13 +219,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：53KB）",
   "review_from": "2025-04-11",
   "review_to": "2025-08-12",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/isedaya_fukusakiten.pdf"
   ],
@@ -251,7 +230,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -263,13 +245,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：68KB）",
   "review_from": "2025-04-11",
   "review_to": "2025-08-12",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/coophimezitadera.pdf"
   ],
@@ -279,7 +256,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -291,13 +271,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：199KB）",
   "review_from": "2025-04-15",
   "review_to": "2025-08-15",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/sanda_ekimaeichibankan.pdf"
   ],
@@ -307,7 +282,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -319,13 +297,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：77KB）",
   "review_from": "2025-04-15",
   "review_to": "2025-08-15",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/dcmakashiookuboten.pdf"
   ],
@@ -335,7 +308,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -347,13 +323,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：118KB）",
   "review_from": "2025-04-15",
   "review_to": "2025-08-15",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/homecentermusashihimezi.pdf"
   ],
@@ -363,7 +334,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -375,13 +349,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：258KB）",
   "review_from": "2025-04-22",
   "review_to": "2025-08-22",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeon_yamasakisc.pdf"
   ],
@@ -391,7 +360,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -403,13 +375,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：204KB）",
   "review_from": "2025-04-22",
   "review_to": "2025-08-22",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeon_awaji.pdf"
   ],
@@ -419,7 +386,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -431,13 +401,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：202KB）",
   "review_from": "2025-04-22",
   "review_to": "2025-08-22",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeon_tuchiyama.pdf"
   ],
@@ -447,7 +412,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -459,13 +427,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：254KB）",
   "review_from": "2025-04-22",
   "review_to": "2025-08-22",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/wadayama_sc.pdf"
   ],
@@ -475,7 +438,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -487,13 +453,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：263KB）",
   "review_from": "2025-04-30",
   "review_to": "2025-09-01",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeon_mikiten.pdf"
   ],
@@ -503,7 +464,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -515,13 +479,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：211KB）",
   "review_from": "2025-04-30",
   "review_to": "2025-09-01",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeon_minamiawaji_sc.pdf"
   ],
@@ -531,7 +490,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -543,13 +505,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：157KB）",
   "review_from": "2025-05-13",
   "review_to": "2025-09-16",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/donnkihotenishinomiya.pdf"
   ],
@@ -559,7 +516,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -571,13 +531,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：203KB）",
   "review_from": "2025-05-13",
   "review_to": "2025-09-16",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeonmikiaoyamashokuhinnkann.pdf"
   ],
@@ -587,7 +542,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -599,13 +557,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：366KB）",
   "review_from": "2025-05-23",
   "review_to": "2025-09-24",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeonmallhimegiootu.pdf"
   ],
@@ -615,7 +568,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -627,13 +583,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：173KB）",
   "review_from": "2025-05-23",
   "review_to": "2025-09-24",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/tonarieseiwadai.pdf"
   ],
@@ -643,7 +594,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -655,13 +609,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：241KB）",
   "review_from": "2025-05-27",
   "review_to": "2025-09-29",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/akoushoppingcity.pdf"
   ],
@@ -671,7 +620,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -683,13 +635,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：279KB）",
   "review_from": "2025-05-27",
   "review_to": "2025-09-29",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/amagasakiqsmall.pdf"
   ],
@@ -699,7 +646,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -711,13 +661,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：3,126KB）",
   "review_from": "2025-06-17",
   "review_to": "2025-10-17",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/aeonmallitamikonyou.pdf"
   ],
@@ -727,7 +672,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -739,13 +687,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：312KB）",
   "review_from": "2025-06-17",
   "review_to": "2025-10-17",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/ionmo-ruinagawa.pdf"
   ],
@@ -755,7 +698,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -767,13 +713,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：252KB）",
   "review_from": "2025-06-17",
   "review_to": "2025-10-17",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/jafa-ma-zutajimanmawadayama.pdf"
   ],
@@ -783,7 +724,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -795,13 +739,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：154KB）",
   "review_from": "2025-06-17",
   "review_to": "2025-10-17",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/fu-deli-zukaminoten.pdf"
   ],
@@ -811,7 +750,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -823,13 +765,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：166KB）",
   "review_from": "2025-06-24",
   "review_to": "2025-10-24",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/ionnishinomiyamondoten.pdf"
   ],
@@ -839,7 +776,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -851,13 +791,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：164KB）",
   "review_from": "2025-06-24",
   "review_to": "2025-10-24",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/soyoranishinomiyaimadu.pdf"
   ],
@@ -867,7 +802,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -879,13 +817,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：150KB）",
   "review_from": "2025-07-01",
   "review_to": "2025-11-04",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/makusubaryukinrakujiten.pdf"
   ],
@@ -895,7 +828,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -907,13 +843,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料1（PDF：1,576KB） 資料2（PDF：9,022KB）",
   "review_from": "2025-03-07",
   "review_to": "2025-07-07",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/ionmollitami1.pdf",
    "https://web.pref.hyogo.lg.jp/ks21/documents/ionmollitami2.pdf"
@@ -924,7 +855,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -936,13 +870,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：3,331KB）",
   "review_from": "2025-03-18",
   "review_to": "2025-07-18",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/greenplazabefu.pdf"
   ],
@@ -952,7 +881,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -964,13 +896,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：4,404KB）",
   "review_from": "2025-04-08",
   "review_to": "2025-08-08",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/akurosupulazasanndawoodytown.pdf"
   ],
@@ -980,7 +907,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -992,13 +922,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：1,973KB）",
   "review_from": "2025-04-11",
   "review_to": "2025-08-12",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/coophimezitadera_1.pdf"
   ],
@@ -1008,7 +933,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1020,13 +948,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：2,502KB）",
   "review_from": "2025-04-15",
   "review_to": "2025-08-15",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/homecentermusashihimezi1.pdf"
   ],
@@ -1036,7 +959,10 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1048,13 +974,8 @@
   "operator": "",
   "new_operator": "",
   "event_on": null,
-  "content": "資料（PDF：3,230KB）",
   "review_from": "2025-04-15",
   "review_to": "2025-08-15",
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/dcmakashiookubo1.pdf"
   ],
@@ -1064,6 +985,9 @@
   "operator_kind": "individual",
   "new_operator_display": "",
   "new_operator_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "content"
+  ]
  }
 ]

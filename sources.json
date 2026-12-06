@@ -6,7 +6,8 @@
   "追加のしかた": "id（半角・重複なし）、name、url、area を書き足すだけ",
   "整理のしかた": "調べて一覧が無いと分かったものは、消さずに enabled:false にして note に理由と確認日を残す。同じところを何度も調べ直さないため",
   "目次ページ": "入口が目次だけで、実物が1階層下にあることが多い（堺市・和泉市・阪南市・八尾市など）。表が無いと判定されたページは、その先の年度別ページを辿るようにしてある",
-  "PDF": "PDFそのものが一覧になっている収集先だけ pdf:true にして落とす。兵庫県のように届出1件ごとの資料（1本8MB×44本）を並べているところは落とさない。PDFは2MBまで"
+  "PDF": "PDFそのものが一覧になっている収集先だけ pdf:true にして落とす。兵庫県のように届出1件ごとの資料（1本8MB×44本）を並べているところは落とさない。PDFは2MBまで",
+  "genbun_dasanai": "true にした取得元は、利用条件が「無断で複製・転用しない」なので、原文の欄（内容・説明会・住民等の意見・市の意見・勧告・備考・extra）をdata/parsed にも data/all.json にも個票にも出さない（運営者の決め 2026-12-06。common/genbun.py・tests/test_genbun.py）。店名・届出日・種類・面積・所在地などの事実の欄は残す"
  },
  "sources": [
   {
@@ -25,7 +26,8 @@
    "wayback": true,
    "wayback_prefix": [
     "https://web.pref.hyogo.lg.jp/ks21/documents/todokede_jyuuran"
-   ]
+   ],
+   "genbun_dasanai": true
   },
   {
    "id": "hyogo-pref-top",
@@ -77,7 +79,8 @@
    "enabled": true,
    "terms": "https://www.pref.osaka.lg.jp/o070050/koho/information/use.html",
    "terms_name": "著作権・リンクについて",
-   "terms_summary": "著作権ページ：写真・記事等は無断使用・転載不可（私的使用・引用を除く）。出典表記の形の指定なし。届出一覧そのものの条件は書かれていない"
+   "terms_summary": "著作権ページ：写真・記事等は無断使用・転載不可（私的使用・引用を除く）。出典表記の形の指定なし。届出一覧そのものの条件は書かれていない",
+   "genbun_dasanai": true
   },
   {
    "id": "osaka-city",
@@ -101,7 +104,8 @@
    "enabled": true,
    "terms": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
    "terms_name": "リンク・著作権・免責事項",
-   "terms_summary": "著作権ページ：文書・画像等は無断で複製・転用不可（私的利用・引用を除く）。出典表記の形の指定なし"
+   "terms_summary": "著作権ページ：文書・画像等は無断で複製・転用不可（私的利用・引用を除く）。出典表記の形の指定なし",
+   "genbun_dasanai": true
   },
   {
    "id": "takatsuki-city",
@@ -280,7 +284,8 @@
    "terms": "https://www.city.sakai.lg.jp/aboutweb/linkchosakuken.html",
    "terms_name": "リンク・著作権・免責事項",
    "terms_summary": "著作権ページ：文書・画像等は無断で複製・転用不可（私的利用・引用を除く）。出典表記の形の指定なし",
-   "terms_note": "堺市 大規模小売店舗の届出状況 と同じサイトなので、同じ利用規約を写した"
+   "terms_note": "堺市 大規模小売店舗の届出状況 と同じサイトなので、同じ利用規約を写した",
+   "genbun_dasanai": true
   },
   {
    "id": "yao-chukibo",
@@ -509,7 +514,8 @@
    "terms": "https://web.pref.hyogo.lg.jp/about_link.html",
    "terms_name": "リンク・著作権・免責事項",
    "terms_summary": "サイト全体の著作権ページは無断で複製・転用不可（私的使用・引用を除く）。出典表記の形の指定なし。オープンデータカタログ（CC BY 4.0）には縦覧状況は登録されていない（2026年9月12日に全924件を確認）",
-   "terms_note": "兵庫県 大規模小売店舗立地法 縦覧状況 と同じサイトなので、同じ利用規約を写した"
+   "terms_note": "兵庫県 大規模小売店舗立地法 縦覧状況 と同じサイトなので、同じ利用規約を写した",
+   "genbun_dasanai": true
   },
   {
    "id": "hyogo-shingikai",

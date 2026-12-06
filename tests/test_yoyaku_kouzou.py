@@ -123,6 +123,7 @@ class 予約台帳の配線(unittest.TestCase):
         gyou = [l.strip() for l in _yomu(os.path.join(HERE, ".gitignore")).splitlines()]
         self.assertTrue({"_yoyaku/", "/_yoyaku/", "_yoyaku", "/_yoyaku"} & set(gyou))
 
+    @unittest.skipUnless(os.path.exists(os.path.join(HERE, kado.DAICHO)), "台帳は 2026-12-06 から公開のリポジトリに置かない（運営者の決め。docs/kyotsu-shiyo.md の「原文の欄を出さない取得元」・tests/test_genbun.py の RefOkiba）。台帳のある置き場で流す時だけ見る")
     def test_相手台帳が予約を要ると書き_どの相手にも固定IDがある(self):
         d = json.loads(_yomu(os.path.join(HERE, kado.DAICHO)))
         self.assertEqual(d.get("yoyaku"), {"hitsuyou": True, "repo": YOYAKU_REPO})

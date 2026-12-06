@@ -8,10 +8,8 @@
   "address": "尼崎市南塚口町四丁目１番１ほか",
   "operator": "株式会社デザインアーク",
   "retailer": "ロイヤルホームセンター株式会社",
-  "content": "",
   "area_m2": 3763,
   "event_on": null,
-  "meeting": "第63回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/63_giann.pdf"
   ],
@@ -20,7 +18,10 @@
   "operator_display": "株式会社デザインアーク",
   "operator_kind": "corp",
   "retailer_display": "ロイヤルホームセンター株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -31,10 +32,8 @@
   "address": "尼崎市次屋三丁目13番",
   "operator": "コストコホールセールジャパン株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 9762,
   "event_on": null,
-  "meeting": "第61回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/61_giann.pdf"
   ],
@@ -43,7 +42,10 @@
   "operator_display": "コストコホールセールジャパン株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -54,10 +56,8 @@
   "address": "尼崎市南塚口町二丁目860、861番地",
   "operator": "尼崎都市開発株式会社ほか６者",
   "retailer": "株式会社ダイエーほか",
-  "content": "",
   "area_m2": null,
   "event_on": "2017-11-03",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -66,7 +66,10 @@
   "operator_display": "尼崎都市開発株式会社ほか６者",
   "operator_kind": "corp",
   "retailer_display": "株式会社ダイエーほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -77,10 +80,8 @@
   "address": "尼崎市南塚口町四丁目１番１ほか",
   "operator": "株式会社デザインアーク",
   "retailer": "ロイヤルホームセンター株式会社",
-  "content": "",
   "area_m2": 3763,
   "event_on": "2016-09-05",
-  "meeting": "第63回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/63_giann.pdf"
   ],
@@ -89,7 +90,10 @@
   "operator_display": "株式会社デザインアーク",
   "operator_kind": "corp",
   "retailer_display": "ロイヤルホームセンター株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -100,10 +104,8 @@
   "address": "高砂市緑丘二丁目１番40号",
   "operator": "高砂商業振興株式会社、高砂北部開発株式会社",
   "retailer": "イオンリテール株式会社ほか",
-  "content": "",
   "area_m2": 19865,
   "event_on": "2017-07-01",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -112,7 +114,10 @@
   "operator_display": "高砂商業振興株式会社、高砂北部開発株式会社",
   "operator_kind": "corp",
   "retailer_display": "イオンリテール株式会社ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -123,10 +128,8 @@
   "address": "小野市王子町593ほか",
   "operator": "マックスバリュ西日本株式会社",
   "retailer": "マックスバリュ西日本株式会社",
-  "content": "",
   "area_m2": 2134,
   "event_on": "2017-03-18",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -135,7 +138,10 @@
   "operator_display": "マックスバリュ西日本株式会社",
   "operator_kind": "corp",
   "retailer_display": "マックスバリュ西日本株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -146,10 +152,8 @@
   "address": "尼崎市南塚口町二丁目860、861番地",
   "operator": "尼崎都市開発株式会社ほか６者",
   "retailer": "株式会社ダイエーほか",
-  "content": "",
   "area_m2": null,
   "event_on": "2017-11-03",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -158,7 +162,10 @@
   "operator_display": "尼崎都市開発株式会社ほか６者",
   "operator_kind": "corp",
   "retailer_display": "株式会社ダイエーほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -169,10 +176,8 @@
   "address": "加古川市加古川町寺家町173番地１号ほか",
   "operator": "日本毛織株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": null,
   "event_on": "2016-10-20",
-  "meeting": "第58回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/58_giann.pdf"
   ],
@@ -181,7 +186,10 @@
   "operator_display": "日本毛織株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -192,10 +200,8 @@
   "address": "高砂市緑丘二丁目１番40号",
   "operator": "高砂商業振興株式会社、高砂北部開発株式会社",
   "retailer": "イオンリテール株式会社ほか",
-  "content": "",
   "area_m2": 19865,
   "event_on": "2017-07-01",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -204,7 +210,10 @@
   "operator_display": "高砂商業振興株式会社、高砂北部開発株式会社",
   "operator_kind": "corp",
   "retailer_display": "イオンリテール株式会社ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -215,10 +224,8 @@
   "address": "尼崎市次屋三丁目13番",
   "operator": "コストコホールセールジャパン株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 9762,
   "event_on": "2017-02-10",
-  "meeting": "第61回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/61_giann.pdf"
   ],
@@ -227,7 +234,10 @@
   "operator_display": "コストコホールセールジャパン株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -238,10 +248,8 @@
   "address": "西宮市高松町100番ほか",
   "operator": "阪急電鉄株式会社",
   "retailer": "株式会社阪急阪神百貨店 ほか 139 者",
-  "content": "",
   "area_m2": 71030,
   "event_on": null,
-  "meeting": "第68回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/68_giann.pdf"
   ],
@@ -250,7 +258,10 @@
   "operator_display": "阪急電鉄株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社阪急阪神百貨店 ほか 139 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -261,10 +272,8 @@
   "address": "姫路市南町１番地ほか",
   "operator": "株式会社山陽百貨店 ほか 18 者",
   "retailer": "株式会社山陽百貨店（衣料品）ほか 13 者",
-  "content": "",
   "area_m2": 27503,
   "event_on": "2014-04-26",
-  "meeting": "第58回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/58_giann.pdf"
   ],
@@ -273,7 +282,10 @@
   "operator_display": "株式会社山陽百貨店 ほか 18 者",
   "operator_kind": "corp",
   "retailer_display": "株式会社山陽百貨店（衣料品）ほか 13 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -284,10 +296,8 @@
   "address": "西宮市池開25",
   "operator": "神鋼不動産株式会社",
   "retailer": "株式会社トライアルカンパニー",
-  "content": "",
   "area_m2": 1834,
   "event_on": "2016-10-27",
-  "meeting": "第59回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/59_giann.pdf"
   ],
@@ -296,7 +306,10 @@
   "operator_display": "神鋼不動産株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社トライアルカンパニー",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -307,10 +320,8 @@
   "address": "姫路市豆腐町字万燈229ほか",
   "operator": "神戸ＳＣ開発株式会社、西日本旅客鉄道株式会社",
   "retailer": "株式会社丸善ジュンク堂書店ほか 39 者",
-  "content": "",
   "area_m2": 5631,
   "event_on": null,
-  "meeting": "第59回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/59_giann.pdf"
   ],
@@ -319,7 +330,10 @@
   "operator_display": "神戸ＳＣ開発株式会社、西日本旅客鉄道株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社丸善ジュンク堂書店ほか 39 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -330,10 +344,8 @@
   "address": "小野市王子町593ほか",
   "operator": "マックスバリュ西日本株式会社",
   "retailer": "マックスバリュ西日本株式会社",
-  "content": "",
   "area_m2": 2134,
   "event_on": "2017-03-18",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -342,7 +354,10 @@
   "operator_display": "マックスバリュ西日本株式会社",
   "operator_kind": "corp",
   "retailer_display": "マックスバリュ西日本株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -353,10 +368,8 @@
   "address": "西宮市高松町100番ほか",
   "operator": "阪急電鉄株式会社",
   "retailer": "株式会社阪急阪神百貨店 ほか 139 者",
-  "content": "",
   "area_m2": 71030,
   "event_on": "2018-06-01",
-  "meeting": "第68回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/68_giann.pdf"
   ],
@@ -365,7 +378,10 @@
   "operator_display": "阪急電鉄株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社阪急阪神百貨店 ほか 139 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -376,10 +392,8 @@
   "address": "尼崎市次屋三丁目13番",
   "operator": "コストコホールセールジャパン株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 9762,
   "event_on": "2017-02-10",
-  "meeting": "第61回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/61_giann.pdf"
   ],
@@ -388,7 +402,10 @@
   "operator_display": "コストコホールセールジャパン株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -399,10 +416,8 @@
   "address": "高砂市緑丘二丁目１番40号",
   "operator": "高砂商業振興株式会社、高砂北部開発株式会社",
   "retailer": "イオンリテール株式会社ほか",
-  "content": "",
   "area_m2": 19865,
   "event_on": "2017-07-01",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -411,7 +426,10 @@
   "operator_display": "高砂商業振興株式会社、高砂北部開発株式会社",
   "operator_kind": "corp",
   "retailer_display": "イオンリテール株式会社ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -422,10 +440,8 @@
   "address": "姫路市豆腐町字万燈229ほか",
   "operator": "神戸ＳＣ開発株式会社、西日本旅客鉄道株式会社",
   "retailer": "株式会社丸善ジュンク堂書店ほか 39 者",
-  "content": "",
   "area_m2": 5631,
   "event_on": "2016-11-17",
-  "meeting": "第59回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/59_giann.pdf"
   ],
@@ -434,7 +450,10 @@
   "operator_display": "神戸ＳＣ開発株式会社、西日本旅客鉄道株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社丸善ジュンク堂書店ほか 39 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -445,10 +464,8 @@
   "address": "伊丹市池尻４丁目１番１号ほか",
   "operator": "三菱 UFJ 信託銀行株式会社",
   "retailer": "イオンリテール株式会社ほか",
-  "content": "",
   "area_m2": 38000,
   "event_on": null,
-  "meeting": "第66回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/66_giann.pdf"
   ],
@@ -457,7 +474,10 @@
   "operator_display": "三菱 UFJ 信託銀行株式会社",
   "operator_kind": "corp",
   "retailer_display": "イオンリテール株式会社ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -468,10 +488,8 @@
   "address": "川西市平野３丁目335番ほか",
   "operator": "コーナン商事株式会社",
   "retailer": "コーナン商事株式会社",
-  "content": "",
   "area_m2": null,
   "event_on": null,
-  "meeting": "第56回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/56_giann.pdf"
   ],
@@ -480,7 +498,10 @@
   "operator_display": "コーナン商事株式会社",
   "operator_kind": "corp",
   "retailer_display": "コーナン商事株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -491,10 +512,8 @@
   "address": "高砂市緑丘二丁目１番40号",
   "operator": "高砂商業振興株式会社、高砂北部開発株式会社",
   "retailer": "イオンリテール株式会社ほか",
-  "content": "",
   "area_m2": 19865,
   "event_on": "2017-07-01",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -503,7 +522,10 @@
   "operator_display": "高砂商業振興株式会社、高砂北部開発株式会社",
   "operator_kind": "corp",
   "retailer_display": "イオンリテール株式会社ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -514,10 +536,8 @@
   "address": "尼崎市南塚口町二丁目860、861番地",
   "operator": "尼崎都市開発株式会社ほか６者",
   "retailer": "株式会社ダイエーほか",
-  "content": "",
   "area_m2": null,
   "event_on": "2017-11-03",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -526,7 +546,10 @@
   "operator_display": "尼崎都市開発株式会社ほか６者",
   "operator_kind": "corp",
   "retailer_display": "株式会社ダイエーほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -537,10 +560,8 @@
   "address": "姫路市北原553－１ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "株式会社コスモス薬品",
-  "content": "",
   "area_m2": 1198,
   "event_on": "2016-06-06",
-  "meeting": "第54回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/54_giann.pdf"
   ],
@@ -549,7 +570,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "株式会社コスモス薬品",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -560,10 +584,8 @@
   "address": "姫路市飾東町庄字二反田164番ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "株式会社コスモス薬品",
-  "content": "",
   "area_m2": 1733,
   "event_on": "2016-07-01",
-  "meeting": "第54回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/54_giann.pdf"
   ],
@@ -572,7 +594,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "株式会社コスモス薬品",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -583,10 +608,8 @@
   "address": "伊丹市中央五丁目３番38号",
   "operator": "株式会社関西スーパーマーケット",
   "retailer": "株式会社関西スーパーマーケット",
-  "content": "",
   "area_m2": null,
   "event_on": "2016-08-05",
-  "meeting": "第56回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/56_giann.pdf"
   ],
@@ -595,7 +618,10 @@
   "operator_display": "株式会社関西スーパーマーケット",
   "operator_kind": "corp",
   "retailer_display": "株式会社関西スーパーマーケット",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -606,10 +632,8 @@
   "address": "川西市平野３丁目335番ほか",
   "operator": "コーナン商事株式会社",
   "retailer": "コーナン商事株式会社",
-  "content": "",
   "area_m2": null,
   "event_on": "2016-08-26",
-  "meeting": "第56回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/56_giann.pdf"
   ],
@@ -618,7 +642,10 @@
   "operator_display": "コーナン商事株式会社",
   "operator_kind": "corp",
   "retailer_display": "コーナン商事株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -629,10 +656,8 @@
   "address": "姫路市北条字定㫖234－23ほか",
   "operator": "ジェイアール西日本不動産開発株式会社",
   "retailer": "コーナン商事株式会社",
-  "content": "",
   "area_m2": 2607,
   "event_on": "2016-11-01",
-  "meeting": "第56回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/56_giann.pdf"
   ],
@@ -641,7 +666,10 @@
   "operator_display": "ジェイアール西日本不動産開発株式会社",
   "operator_kind": "corp",
   "retailer_display": "コーナン商事株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -652,10 +680,8 @@
   "address": "揖保郡太子町鵤字秋貞414ほか",
   "operator": "上新電機株式会社",
   "retailer": "上新電機株式会社",
-  "content": "",
   "area_m2": 2542,
   "event_on": "2016-09-30",
-  "meeting": "第57回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/57_giann.pdf"
   ],
@@ -664,7 +690,10 @@
   "operator_display": "上新電機株式会社",
   "operator_kind": "corp",
   "retailer_display": "上新電機株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -675,10 +704,8 @@
   "address": "相生市本郷町2012ほか",
   "operator": "共栄商事株式会社",
   "retailer": "大黒天物産株式会社",
-  "content": "",
   "area_m2": 1365,
   "event_on": "2016-10-15",
-  "meeting": "第58回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/58_giann.pdf"
   ],
@@ -687,7 +714,10 @@
   "operator_display": "共栄商事株式会社",
   "operator_kind": "corp",
   "retailer_display": "大黒天物産株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -698,10 +728,8 @@
   "address": "宍粟市山崎町中井185番地",
   "operator": "ゴダイ株式会社",
   "retailer": "ゴダイ株式会社",
-  "content": "",
   "area_m2": 1190,
   "event_on": "2016-10-19",
-  "meeting": "第58回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/58_giann.pdf"
   ],
@@ -710,7 +738,10 @@
   "operator_display": "ゴダイ株式会社",
   "operator_kind": "corp",
   "retailer_display": "ゴダイ株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -721,10 +752,8 @@
   "address": "加古川市加古川町寺家町173番地１号ほか",
   "operator": "日本毛織株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": null,
   "event_on": "2016-10-20",
-  "meeting": "第58回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/58_giann.pdf"
   ],
@@ -733,7 +762,10 @@
   "operator_display": "日本毛織株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -744,10 +776,8 @@
   "address": "西宮市池開25",
   "operator": "神鋼不動産株式会社",
   "retailer": "株式会社トライアルカンパニー",
-  "content": "",
   "area_m2": 1834,
   "event_on": "2016-10-27",
-  "meeting": "第59回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/59_giann.pdf"
   ],
@@ -756,7 +786,10 @@
   "operator_display": "神鋼不動産株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社トライアルカンパニー",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -767,10 +800,8 @@
   "address": "洲本市上内膳字舟川原404番１ほか",
   "operator": "コーナン商事株式会社、株式会社マルナカ",
   "retailer": "",
-  "content": "",
   "area_m2": 8307,
   "event_on": "2016-10-25",
-  "meeting": "第58回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/58_giann.pdf"
   ],
@@ -779,7 +810,10 @@
   "operator_display": "コーナン商事株式会社、株式会社マルナカ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -790,10 +824,8 @@
   "address": "姫路市南町１番地ほか",
   "operator": "株式会社山陽百貨店 ほか 18 者",
   "retailer": "株式会社山陽百貨店（衣料品）ほか 13 者",
-  "content": "",
   "area_m2": 27503,
   "event_on": "2014-04-26",
-  "meeting": "第58回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/58_giann.pdf"
   ],
@@ -802,7 +834,10 @@
   "operator_display": "株式会社山陽百貨店 ほか 18 者",
   "operator_kind": "corp",
   "retailer_display": "株式会社山陽百貨店（衣料品）ほか 13 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -813,10 +848,8 @@
   "address": "姫路市豆腐町字万燈229ほか",
   "operator": "神戸ＳＣ開発株式会社、西日本旅客鉄道株式会社",
   "retailer": "株式会社丸善ジュンク堂書店ほか 39 者",
-  "content": "",
   "area_m2": 5631,
   "event_on": "2016-11-17",
-  "meeting": "第59回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/59_giann.pdf"
   ],
@@ -825,7 +858,10 @@
   "operator_display": "神戸ＳＣ開発株式会社、西日本旅客鉄道株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社丸善ジュンク堂書店ほか 39 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -836,10 +872,8 @@
   "address": "明石市大明石町１丁目1199-2ほか",
   "operator": "明石駅前南地区市街地再開発組合",
   "retailer": "",
-  "content": "",
   "area_m2": 8,
   "event_on": "2016-12-01",
-  "meeting": "第59回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/59_giann.pdf"
   ],
@@ -848,7 +882,10 @@
   "operator_display": "明石駅前南地区市街地再開発組合",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -859,10 +896,8 @@
   "address": "美方郡新温泉町井土字米持前19ほか",
   "operator": "ゴダイ株式会社",
   "retailer": "ゴダイ株式会社",
-  "content": "",
   "area_m2": 1369,
   "event_on": "2017-01-14",
-  "meeting": "第60回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/60_giann.pdf"
   ],
@@ -871,7 +906,10 @@
   "operator_display": "ゴダイ株式会社",
   "operator_kind": "corp",
   "retailer_display": "ゴダイ株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -882,10 +920,8 @@
   "address": "尼崎市次屋三丁目13番",
   "operator": "コストコホールセールジャパン株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 9762,
   "event_on": "2017-02-10",
-  "meeting": "第61回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/61_giann.pdf"
   ],
@@ -894,7 +930,10 @@
   "operator_display": "コストコホールセールジャパン株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -905,10 +944,8 @@
   "address": "たつの市新宮町新宮80番12ほか",
   "operator": "株式会社銀ビルストアー、ゴダイ株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 1459,
   "event_on": "2017-02-15",
-  "meeting": "第61回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/61_giann.pdf"
   ],
@@ -917,7 +954,10 @@
   "operator_display": "株式会社銀ビルストアー、ゴダイ株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -928,10 +968,8 @@
   "address": "伊丹市昆陽東25番４ほか",
   "operator": "株式会社阪急オアシス",
   "retailer": "株式会社阪急オアシス（食料品等）ほか",
-  "content": "",
   "area_m2": 2441,
   "event_on": "2017-04-20",
-  "meeting": "第62回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/62_giann.pdf"
   ],
@@ -940,7 +978,10 @@
   "operator_display": "株式会社阪急オアシス",
   "operator_kind": "corp",
   "retailer_display": "株式会社阪急オアシス（食料品等）ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -951,10 +992,8 @@
   "address": "尼崎市南塚口町四丁目１番１ほか",
   "operator": "株式会社デザインアーク",
   "retailer": "ロイヤルホームセンター株式会社",
-  "content": "",
   "area_m2": 3763,
   "event_on": "2016-09-05",
-  "meeting": "第63回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/63_giann.pdf"
   ],
@@ -963,7 +1002,10 @@
   "operator_display": "株式会社デザインアーク",
   "operator_kind": "corp",
   "retailer_display": "ロイヤルホームセンター株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -974,10 +1016,8 @@
   "address": "伊丹市鴻池四丁目14番１ほか",
   "operator": "株式会社阪急オアシス",
   "retailer": "",
-  "content": "",
   "area_m2": 5769,
   "event_on": "2017-05-09",
-  "meeting": "第64回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/64_giann.pdf"
   ],
@@ -986,7 +1026,10 @@
   "operator_display": "株式会社阪急オアシス",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -997,10 +1040,8 @@
   "address": "姫路市日出町三丁目38番地１",
   "operator": "株式会社ナガタ薬品",
   "retailer": "株式会社ナガタ薬品",
-  "content": "",
   "area_m2": 1761,
   "event_on": "2017-06-13",
-  "meeting": "第64回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/64_giann.pdf"
   ],
@@ -1009,7 +1050,10 @@
   "operator_display": "株式会社ナガタ薬品",
   "operator_kind": "corp",
   "retailer_display": "株式会社ナガタ薬品",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -1020,10 +1064,8 @@
   "address": "伊丹市池尻４丁目１番１号ほか",
   "operator": "三菱 UFJ 信託銀行株式会社",
   "retailer": "イオンリテール株式会社ほか",
-  "content": "",
   "area_m2": 38000,
   "event_on": "2017-08-23",
-  "meeting": "第66回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/66_giann.pdf"
   ],
@@ -1032,7 +1074,10 @@
   "operator_display": "三菱 UFJ 信託銀行株式会社",
   "operator_kind": "corp",
   "retailer_display": "イオンリテール株式会社ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1043,10 +1088,8 @@
   "address": "明石市魚住町清水",
   "operator": "",
   "retailer": "",
-  "content": "",
   "area_m2": 4119,
   "event_on": null,
-  "meeting": "第93回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/93_giann.pdf"
   ],
@@ -1056,7 +1099,10 @@
   "operator_kind": "individual",
   "retailer_display": "物品販売業を営む店舗",
   "retailer_kind": "individual",
-  "address_redacted": true
+  "address_redacted": true,
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1067,10 +1113,8 @@
   "address": "明石市魚住町清水2464番１",
   "operator": "株式会社トライアルカンパニーほか",
   "retailer": "株式会社トライアルカンパニー、株式会社ユウキ自動車",
-  "content": "",
   "area_m2": 4119,
   "event_on": "2017-09-19",
-  "meeting": "第67回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/67_giann.pdf"
   ],
@@ -1079,7 +1123,10 @@
   "operator_display": "株式会社トライアルカンパニーほか",
   "operator_kind": "corp",
   "retailer_display": "株式会社トライアルカンパニー、株式会社ユウキ自動車",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1090,10 +1137,8 @@
   "address": "姫路市南今宿1600番地２ほか",
   "operator": "マックスバリュ西日本株式会社",
   "retailer": "マックスバリュ西日本株式会社",
-  "content": "",
   "area_m2": 1532,
   "event_on": "2017-10-29",
-  "meeting": "第68回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/68_giann.pdf"
   ],
@@ -1102,7 +1147,10 @@
   "operator_display": "マックスバリュ西日本株式会社",
   "operator_kind": "corp",
   "retailer_display": "マックスバリュ西日本株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -1113,10 +1161,8 @@
   "address": "尼崎市南塚口町二丁目860、861番地",
   "operator": "尼崎都市開発株式会社ほか６者",
   "retailer": "株式会社ダイエーほか",
-  "content": "",
   "area_m2": null,
   "event_on": "2017-11-03",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -1125,7 +1171,10 @@
   "operator_display": "尼崎都市開発株式会社ほか６者",
   "operator_kind": "corp",
   "retailer_display": "株式会社ダイエーほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第8条第7項",
@@ -1136,10 +1185,8 @@
   "address": "たつの市新宮町新宮80番12ほか",
   "operator": "株式会社銀ビルストアー、ゴダイ株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 1459,
   "event_on": null,
-  "meeting": "第64回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/64_giann.pdf"
   ],
@@ -1148,7 +1195,10 @@
   "operator_display": "株式会社銀ビルストアー、ゴダイ株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1159,10 +1209,8 @@
   "address": "西宮市高松町100番ほか",
   "operator": "阪急電鉄株式会社",
   "retailer": "株式会社阪急阪神百貨店 ほか 139 者",
-  "content": "",
   "area_m2": 71030,
   "event_on": "2018-06-01",
-  "meeting": "第68回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/68_giann.pdf"
   ],
@@ -1171,7 +1219,10 @@
   "operator_display": "阪急電鉄株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社阪急阪神百貨店 ほか 139 者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -1182,10 +1233,8 @@
   "address": "小野市王子町593ほか",
   "operator": "マックスバリュ西日本株式会社",
   "retailer": "マックスバリュ西日本株式会社",
-  "content": "",
   "area_m2": 2134,
   "event_on": "2017-03-18",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -1194,7 +1243,10 @@
   "operator_display": "マックスバリュ西日本株式会社",
   "operator_kind": "corp",
   "retailer_display": "マックスバリュ西日本株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -1205,10 +1257,8 @@
   "address": "西宮市池開25",
   "operator": "神鋼不動産株式会社",
   "retailer": "株式会社トライアルカンパニー",
-  "content": "",
   "area_m2": 1834,
   "event_on": null,
-  "meeting": "第65回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/65_giann.pdf"
   ],
@@ -1217,7 +1267,10 @@
   "operator_display": "神鋼不動産株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社トライアルカンパニー",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -1228,10 +1281,8 @@
   "address": "高砂市緑丘二丁目１番40号",
   "operator": "高砂商業振興株式会社、高砂北部開発株式会社",
   "retailer": "イオンリテール株式会社ほか",
-  "content": "",
   "area_m2": 19865,
   "event_on": "2017-07-01",
-  "meeting": "第69回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/69_giann.pdf"
   ],
@@ -1240,7 +1291,10 @@
   "operator_display": "高砂商業振興株式会社、高砂北部開発株式会社",
   "operator_kind": "corp",
   "retailer_display": "イオンリテール株式会社ほか",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1251,10 +1305,8 @@
   "address": "姫路市駅前町字御殿前188－１ほか",
   "operator": "マルイト株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 5260,
   "event_on": "2018-03-01",
-  "meeting": "第70回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/70_giann.pdf"
   ],
@@ -1263,7 +1315,10 @@
   "operator_display": "マルイト株式会社",
   "operator_kind": "corp",
   "retailer_display": "未定３者",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1274,10 +1329,8 @@
   "address": "加古川市野口町坂元98－２ほか",
   "operator": "株式会社ニトリ",
   "retailer": "株式会社ニトリ",
-  "content": "",
   "area_m2": 5052,
   "event_on": "2018-06-13",
-  "meeting": "第73回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/73_giann.pdf"
   ],
@@ -1286,7 +1339,10 @@
   "operator_display": "株式会社ニトリ",
   "operator_kind": "corp",
   "retailer_display": "株式会社ニトリ",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1297,10 +1353,8 @@
   "address": "川辺郡猪名川町伏見台一丁目１－56ほか",
   "operator": "株式会社マルハチホールディングス",
   "retailer": "",
-  "content": "",
   "area_m2": 2989,
   "event_on": "2018-06-25",
-  "meeting": "第74回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/74_giann.pdf"
   ],
@@ -1309,7 +1363,10 @@
   "operator_display": "株式会社マルハチホールディングス",
   "operator_kind": "corp",
   "retailer_display": "物品販売業を営む店舗",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1320,10 +1377,8 @@
   "address": "宝塚市仁川北町一丁目46番１ほか",
   "operator": "株式会社万代",
   "retailer": "株式会社万代 ほか未定１者",
-  "content": "",
   "area_m2": 2233,
   "event_on": "2018-07-08",
-  "meeting": "第74回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/74_giann.pdf"
   ],
@@ -1332,7 +1387,10 @@
   "operator_display": "株式会社万代",
   "operator_kind": "corp",
   "retailer_display": "株式会社万代 ほか未定１者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1343,10 +1401,8 @@
   "address": "明石市硯町三丁目455-１ほか",
   "operator": "オリックス株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 4210,
   "event_on": "2018-09-25",
-  "meeting": "第76回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/76_giann.pdf"
   ],
@@ -1355,7 +1411,10 @@
   "operator_display": "オリックス株式会社",
   "operator_kind": "corp",
   "retailer_display": "物品販売業を営む店舗",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1366,10 +1425,8 @@
   "address": "三田市三輪四丁目１－13ほか",
   "operator": "マックスバリュ西日本株式会社",
   "retailer": "マックスバリュ西日本株式会社",
-  "content": "",
   "area_m2": 1489,
   "event_on": "2018-10-24",
-  "meeting": "第77回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/77_giann.pdf"
   ],
@@ -1378,7 +1435,10 @@
   "operator_display": "マックスバリュ西日本株式会社",
   "operator_kind": "corp",
   "retailer_display": "マックスバリュ西日本株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1389,10 +1449,8 @@
   "address": "川西市多田桜木一丁目102ほか",
   "operator": "イオンタウン株式会社",
   "retailer": "株式会社ダイエー ほか未定８者",
-  "content": "",
   "area_m2": 5797,
   "event_on": "2018-11-01",
-  "meeting": "第77回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/77_giann.pdf"
   ],
@@ -1401,7 +1459,10 @@
   "operator_display": "イオンタウン株式会社",
   "operator_kind": "corp",
   "retailer_display": "株式会社ダイエー ほか未定８者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1412,10 +1473,8 @@
   "address": "明石市朝霧東町三丁目707番１ほか",
   "operator": "ヤマダストアー株式会社",
   "retailer": "ヤマダストアー株式会社 他２者",
-  "content": "",
   "area_m2": 1756,
   "event_on": "2018-11-09",
-  "meeting": "第77回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/77_giann.pdf"
   ],
@@ -1424,7 +1483,10 @@
   "operator_display": "ヤマダストアー株式会社",
   "operator_kind": "corp",
   "retailer_display": "ヤマダストアー株式会社 他２者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1435,10 +1497,8 @@
   "address": "三田市けやき台一丁目５番",
   "operator": "株式会社北摂コミュニティ開発センター",
   "retailer": "上新電機株式会社（生活家電等）ほか３者",
-  "content": "",
   "area_m2": 5511,
   "event_on": "2018-12-06",
-  "meeting": "第78回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/78_giann.pdf"
   ],
@@ -1447,7 +1507,10 @@
   "operator_display": "株式会社北摂コミュニティ開発センター",
   "operator_kind": "corp",
   "retailer_display": "上新電機株式会社（生活家電等）ほか３者",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1458,10 +1521,8 @@
   "address": "尼崎市大庄北五丁目71番",
   "operator": "株式会社ニトリ",
   "retailer": "",
-  "content": "",
   "area_m2": 6791,
   "event_on": "2018-12-28",
-  "meeting": "第79回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/79_giann.pdf"
   ],
@@ -1470,7 +1531,10 @@
   "operator_display": "株式会社ニトリ",
   "operator_kind": "corp",
   "retailer_display": "物品販売業を営む店舗",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1481,10 +1545,8 @@
   "address": "佐用郡佐用町佐用87ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "株式会社コスモス薬品",
-  "content": "",
   "area_m2": 1528,
   "event_on": "2019-02-19",
-  "meeting": "第82回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/82_giann.pdf"
   ],
@@ -1493,7 +1555,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "株式会社コスモス薬品",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第8条第7項",
@@ -1504,10 +1569,8 @@
   "address": "宍粟市山崎町中井185番地",
   "operator": "ゴダイ株式会社",
   "retailer": "ゴダイ株式会社",
-  "content": "",
   "area_m2": 1190,
   "event_on": null,
-  "meeting": "第77回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/77_giann.pdf"
   ],
@@ -1516,7 +1579,10 @@
   "operator_display": "ゴダイ株式会社",
   "operator_kind": "corp",
   "retailer_display": "ゴダイ株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1527,10 +1593,8 @@
   "address": "伊丹市西野一丁目１番地１号ほか",
   "operator": "神戸トヨペット株式会社",
   "retailer": "神戸トヨペット株式会社",
-  "content": "",
   "area_m2": 4063,
   "event_on": "2019-04-30",
-  "meeting": "第83回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/83_giann.pdf"
   ],
@@ -1539,7 +1603,10 @@
   "operator_display": "神戸トヨペット株式会社",
   "operator_kind": "corp",
   "retailer_display": "神戸トヨペット株式会社",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1550,10 +1617,8 @@
   "address": "三田市ゆりのき台三丁目26－１ほか",
   "operator": "アーク不動産株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 4406,
   "event_on": "2019-06-20",
-  "meeting": "第85回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/85_giann.pdf"
   ],
@@ -1562,7 +1627,10 @@
   "operator_display": "アーク不動産株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1573,10 +1641,8 @@
   "address": "姫路市大津区大津町一丁目50番",
   "operator": "日鉄興和不動産株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 7181,
   "event_on": "2019-06-25",
-  "meeting": "第85回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/85_giann.pdf"
   ],
@@ -1585,7 +1651,10 @@
   "operator_display": "日鉄興和不動産株式会社",
   "operator_kind": "corp",
   "retailer_display": "物品販売業を営む店舗",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1596,10 +1665,8 @@
   "address": "",
   "operator": "株式会社阪急オアシス、ロイヤルホームセンター株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 15563,
   "event_on": "2019-07-31",
-  "meeting": "第87回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/87_giann.pdf"
   ],
@@ -1609,7 +1676,10 @@
   "operator_kind": "corp",
   "retailer_display": "",
   "retailer_kind": "individual",
-  "address_nakatta": true
+  "address_nakatta": true,
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1620,10 +1690,8 @@
   "address": "姫路市飾磨区城南町二丁目30番ほか",
   "operator": "マックスバリュ西日本株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 1466,
   "event_on": "2019-08-26",
-  "meeting": "第86回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/86_giann.pdf"
   ],
@@ -1632,7 +1700,10 @@
   "operator_display": "マックスバリュ西日本株式会社",
   "operator_kind": "corp",
   "retailer_display": "物品販売業を営む店舗",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1643,10 +1714,8 @@
   "address": "姫路市網干区大江島91ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1652,
   "event_on": "2020-05-14",
-  "meeting": "第92回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/92_giann.pdf"
   ],
@@ -1655,7 +1724,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "物品販売業を営む店舗",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1666,10 +1738,8 @@
   "address": "明石市魚住町清水",
   "operator": "",
   "retailer": "",
-  "content": "",
   "area_m2": 4119,
   "event_on": "2019-09-24",
-  "meeting": "第93回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/93_giann.pdf"
   ],
@@ -1679,7 +1749,10 @@
   "operator_kind": "individual",
   "retailer_display": "物品販売業を営む店舗",
   "retailer_kind": "individual",
-  "address_redacted": true
+  "address_redacted": true,
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1690,10 +1763,8 @@
   "address": "加古川市平岡町高畑字乾角451番17ほか",
   "operator": "株式会社ハローズ",
   "retailer": "株式会社ザグザグ",
-  "content": "",
   "area_m2": 4966,
   "event_on": "2020-12-29",
-  "meeting": "第97回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/97_giann.pdf"
   ],
@@ -1702,7 +1773,10 @@
   "operator_display": "株式会社ハローズ",
   "operator_kind": "corp",
   "retailer_display": "株式会社ザグザグ",
-  "retailer_kind": "corp"
+  "retailer_kind": "corp",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1713,10 +1787,8 @@
   "address": "西宮市高須町一丁目",
   "operator": "",
   "retailer": "",
-  "content": "",
   "area_m2": 1384,
   "event_on": "2021-01-01",
-  "meeting": "第98回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/98_gian01.pdf"
   ],
@@ -1726,7 +1798,10 @@
   "operator_kind": "individual",
   "retailer_display": "",
   "retailer_kind": "individual",
-  "address_redacted": true
+  "address_redacted": true,
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1737,10 +1812,8 @@
   "address": "姫路市広峰一丁目806番地86",
   "operator": "株式会社マルアイ、スギホールディングス株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 1659,
   "event_on": "2021-12-01",
-  "meeting": "第106回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/106_giann.pdf"
   ],
@@ -1749,7 +1822,10 @@
   "operator_display": "株式会社マルアイ、スギホールディングス株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1760,10 +1836,8 @@
   "address": "姫路市大津区恵美酒町二丁目112番ほか",
   "operator": "株式会社ザグザグ",
   "retailer": "",
-  "content": "",
   "area_m2": 1290,
   "event_on": "2021-12-09",
-  "meeting": "第106回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/106_giann.pdf"
   ],
@@ -1772,7 +1846,10 @@
   "operator_display": "株式会社ザグザグ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1783,10 +1860,8 @@
   "address": "姫路市飾磨区細江2560ほか",
   "operator": "シキボウ株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 32478,
   "event_on": "2022-05-09",
-  "meeting": "第110回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/110_giann.pdf"
   ],
@@ -1795,7 +1870,10 @@
   "operator_display": "シキボウ株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1806,10 +1884,8 @@
   "address": "姫路市広畑区西蒲田４番ほか",
   "operator": "ヤマダストアー株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 7,
   "event_on": "2022-10-01",
-  "meeting": "第113回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/113_gian.pdf"
   ],
@@ -1818,7 +1894,10 @@
   "operator_display": "ヤマダストアー株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1829,10 +1908,8 @@
   "address": "尼崎市南塚口町二丁目865番地",
   "operator": "野村不動産株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 5501,
   "event_on": "2022-09-19",
-  "meeting": "第114回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/114_giann.pdf"
   ],
@@ -1841,7 +1918,10 @@
   "operator_display": "野村不動産株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1852,10 +1932,8 @@
   "address": "三田市すずかけ台３番２",
   "operator": "大和ハウスリアルティマネジメント株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 4529,
   "event_on": "2022-12-01",
-  "meeting": "第115回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/115_giann.pdf"
   ],
@@ -1864,7 +1942,10 @@
   "operator_display": "大和ハウスリアルティマネジメント株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1875,10 +1956,8 @@
   "address": "姫路市飾磨区細江",
   "operator": "",
   "retailer": "",
-  "content": "",
   "area_m2": null,
   "event_on": "2023-01-12",
-  "meeting": "第116回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/116_giann.pdf"
   ],
@@ -1888,7 +1967,10 @@
   "operator_kind": "individual",
   "retailer_display": "",
   "retailer_kind": "individual",
-  "address_redacted": true
+  "address_redacted": true,
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1899,10 +1981,8 @@
   "address": "赤穂市細野町28番１ほか",
   "operator": "株式会社トライアルカンパニー",
   "retailer": "",
-  "content": "",
   "area_m2": 4954,
   "event_on": "2023-02-01",
-  "meeting": "第117回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/117_giann.pdf"
   ],
@@ -1911,7 +1991,10 @@
   "operator_display": "株式会社トライアルカンパニー",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1922,10 +2005,8 @@
   "address": "宍粟市山崎町下広瀬104－１ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1638,
   "event_on": "2023-02-01",
-  "meeting": "第122回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/122_giann.pdf"
   ],
@@ -1934,7 +2015,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1945,10 +2029,8 @@
   "address": "姫路市広畑区才742番地１ほか",
   "operator": "株式会社マルアイ",
   "retailer": "",
-  "content": "",
   "area_m2": 1296,
   "event_on": "2023-10-10",
-  "meeting": "第123回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/123_gian.pdf"
   ],
@@ -1957,7 +2039,10 @@
   "operator_display": "株式会社マルアイ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1968,10 +2053,8 @@
   "address": "姫路市広畑区才",
   "operator": "",
   "retailer": "",
-  "content": "",
   "area_m2": 1987,
   "event_on": "2023-10-10",
-  "meeting": "第123回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/123_gian.pdf"
   ],
@@ -1981,7 +2064,10 @@
   "operator_kind": "individual",
   "retailer_display": "",
   "retailer_kind": "individual",
-  "address_redacted": true
+  "address_redacted": true,
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -1992,10 +2078,8 @@
   "address": "明石市二見町西二見西山ノ上44番地",
   "operator": "株式会社マルハチエステート",
   "retailer": "",
-  "content": "",
   "area_m2": 18919,
   "event_on": "2023-12-01",
-  "meeting": "第125回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/125_giann.pdf"
   ],
@@ -2004,7 +2088,10 @@
   "operator_display": "株式会社マルハチエステート",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2015,10 +2102,8 @@
   "address": "姫路市飾磨区加茂203番１ほか",
   "operator": "エスケーホールディングス株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 1960,
   "event_on": "2024-02-22",
-  "meeting": "第127回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/127_giann.pdf"
   ],
@@ -2027,7 +2112,10 @@
   "operator_display": "エスケーホールディングス株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2038,10 +2126,8 @@
   "address": "姫路市広畑区夢前町一丁目２番６ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1396,
   "event_on": "2024-04-10",
-  "meeting": "第127回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/127_giann.pdf"
   ],
@@ -2050,7 +2136,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2061,10 +2150,8 @@
   "address": "たつの市龍野町島田字岸ノ下746ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1165,
   "event_on": "2024-04-22",
-  "meeting": "第127回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/127_giann.pdf"
   ],
@@ -2073,7 +2160,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2084,10 +2174,8 @@
   "address": "姫路市花田町上原田字裏垣内204番ほか",
   "operator": "株式会社ザグザグ",
   "retailer": "",
-  "content": "",
   "area_m2": 1456,
   "event_on": "2024-07-09",
-  "meeting": "第130回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/130_gian.pdf"
   ],
@@ -2096,7 +2184,10 @@
   "operator_display": "株式会社ザグザグ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2107,10 +2198,8 @@
   "address": "洲本市下加茂一丁目554番ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1929,
   "event_on": "2024-07-10",
-  "meeting": "第130回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/130_gian.pdf"
   ],
@@ -2119,7 +2208,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2130,10 +2222,8 @@
   "address": "淡路市久留麻字神田2025番１ほか",
   "operator": "株式会社ザグザグ",
   "retailer": "",
-  "content": "",
   "area_m2": 1162,
   "event_on": "2024-08-29",
-  "meeting": "第132回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/132_gian.pdf"
   ],
@@ -2142,7 +2232,10 @@
   "operator_display": "株式会社ザグザグ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2153,10 +2246,8 @@
   "address": "姫路市城東町字五反田66番１ほか",
   "operator": "株式会社カワベ",
   "retailer": "",
-  "content": "",
   "area_m2": 1587,
   "event_on": "2024-09-10",
-  "meeting": "第131回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/131_gian.pdf"
   ],
@@ -2165,7 +2256,10 @@
   "operator_display": "株式会社カワベ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2176,10 +2270,8 @@
   "address": "姫路市岩端町119番ほか",
   "operator": "スリーエイチ株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 1104,
   "event_on": "2024-10-08",
-  "meeting": "第132回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/132_gian.pdf"
   ],
@@ -2188,7 +2280,10 @@
   "operator_display": "スリーエイチ株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2199,10 +2294,8 @@
   "address": "洲本市物部三丁目639番地ほか",
   "operator": "株式会社フジ",
   "retailer": "",
-  "content": "",
   "area_m2": 2124,
   "event_on": "2024-10-30",
-  "meeting": "第133回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/133_gian.pdf"
   ],
@@ -2211,7 +2304,10 @@
   "operator_display": "株式会社フジ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2222,10 +2318,8 @@
   "address": "姫路市飾東町庄字新田61番１ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1390,
   "event_on": "2024-12-02",
-  "meeting": "第133回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/133_gian.pdf"
   ],
@@ -2234,7 +2328,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2245,10 +2342,8 @@
   "address": "丹波市柏原町柏原字下シゲキ2872番１ほか",
   "operator": "株式会社さとう",
   "retailer": "",
-  "content": "",
   "area_m2": 1825,
   "event_on": "2025-02-04",
-  "meeting": "第134回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/134_gian.pdf"
   ],
@@ -2257,7 +2352,10 @@
   "operator_display": "株式会社さとう",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2268,10 +2366,8 @@
   "address": "川西市加茂五丁目28番１ほか",
   "operator": "株式会社エスアンドエスコーポレーション",
   "retailer": "",
-  "content": "",
   "area_m2": 1716,
   "event_on": "2025-02-05",
-  "meeting": "第134回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/134_gian.pdf"
   ],
@@ -2280,7 +2376,10 @@
   "operator_display": "株式会社エスアンドエスコーポレーション",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2291,10 +2390,8 @@
   "address": "川西市見野三丁目105番６ほか",
   "operator": "ダイレックス株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 1619,
   "event_on": "2025-02-21",
-  "meeting": "第135回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/135_gian.pdf"
   ],
@@ -2303,7 +2400,10 @@
   "operator_display": "ダイレックス株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2314,10 +2414,8 @@
   "address": "姫路市大塩町宮前４番地",
   "operator": "株式会社トーホー",
   "retailer": "",
-  "content": "",
   "area_m2": 1325,
   "event_on": "2025-03-01",
-  "meeting": "第135回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/135_gian.pdf"
   ],
@@ -2326,7 +2424,10 @@
   "operator_display": "株式会社トーホー",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2337,10 +2438,8 @@
   "address": "丹波篠山市吹新字長藪ノ坪28番１ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1374,
   "event_on": "2025-03-23",
-  "meeting": "第135回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/135_gian.pdf"
   ],
@@ -2349,7 +2448,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2360,10 +2462,8 @@
   "address": "姫路市広畑区高浜町二丁目１ほか",
   "operator": "株式会社マルアイ",
   "retailer": "",
-  "content": "",
   "area_m2": 1609,
   "event_on": "2025-04-28",
-  "meeting": "第136回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/136_gian.pdf"
   ],
@@ -2372,7 +2472,10 @@
   "operator_display": "株式会社マルアイ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2383,10 +2486,8 @@
   "address": "たつの市神岡町東觜崎字六反田598番１ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1317,
   "event_on": "2025-07-19",
-  "meeting": "第138回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/138_gian.pdf"
   ],
@@ -2395,7 +2496,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2406,10 +2510,8 @@
   "address": "加古川市平岡町一色下池592－４ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1382,
   "event_on": "2025-07-21",
-  "meeting": "第139回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/139_gian.pdf"
   ],
@@ -2418,7 +2520,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2429,10 +2534,8 @@
   "address": "伊丹市北園一丁目38番２号ほか",
   "operator": "株式会社小西園芸社",
   "retailer": "",
-  "content": "",
   "area_m2": 1559,
   "event_on": "2025-08-10",
-  "meeting": "第140回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/140_gian.pdf"
   ],
@@ -2441,7 +2544,10 @@
   "operator_display": "株式会社小西園芸社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2452,10 +2558,8 @@
   "address": "姫路市砥堀字梨ノ木185番ほか",
   "operator": "株式会社ハローズ",
   "retailer": "",
-  "content": "",
   "area_m2": 3070,
   "event_on": "2025-09-18",
-  "meeting": "第141回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/141_gian.pdf"
   ],
@@ -2464,7 +2568,10 @@
   "operator_display": "株式会社ハローズ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2475,10 +2582,8 @@
   "address": "加古郡稲美町六分一字百丁歩1362番地50ほか",
   "operator": "キング醸造株式会社",
   "retailer": "",
-  "content": "",
   "area_m2": 2573,
   "event_on": "2025-10-13",
-  "meeting": "第141回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/141_gian.pdf"
   ],
@@ -2487,7 +2592,10 @@
   "operator_display": "キング醸造株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "",
@@ -2498,10 +2606,8 @@
   "address": "伊丹市藤ノ木一丁目１番",
   "operator": "三菱 UFJ 信託銀行株式会社",
   "retailer": "",
-  "content": "駐車場の自動車の出入口の数及び位置の変更",
   "area_m2": 52024,
   "event_on": "2025-02-24",
-  "meeting": "第143回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/143gian.pdf"
   ],
@@ -2510,7 +2616,11 @@
   "operator_display": "三菱 UFJ 信託銀行株式会社",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "content",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2521,10 +2631,8 @@
   "address": "姫路市豊富町御蔭字四辻󠄀1291番２ほか",
   "operator": "株式会社フジ",
   "retailer": "",
-  "content": "",
   "area_m2": 2348,
   "event_on": "2025-11-14",
-  "meeting": "第142回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/142_gian.pdf"
   ],
@@ -2533,7 +2641,10 @@
   "operator_display": "株式会社フジ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2544,10 +2655,8 @@
   "address": "西宮市今津社前町36番１",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1356,
   "event_on": "2025-12-29",
-  "meeting": "第143回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/143gian.pdf"
   ],
@@ -2556,7 +2665,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2567,10 +2679,8 @@
   "address": "姫路市四郷町見野字拂戸788番の一部ほか",
   "operator": "株式会社トライアルカンパニー",
   "retailer": "",
-  "content": "",
   "area_m2": 4215,
   "event_on": "2026-01-20",
-  "meeting": "第145回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/145gian.pdf"
   ],
@@ -2579,7 +2689,10 @@
   "operator_display": "株式会社トライアルカンパニー",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2590,10 +2703,8 @@
   "address": "加古川市加古川町北在家2699番ほか",
   "operator": "株式会社ザグザグ",
   "retailer": "",
-  "content": "",
   "area_m2": 1223,
   "event_on": "2026-01-31",
-  "meeting": "第144回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/144gian.pdf"
   ],
@@ -2602,7 +2713,10 @@
   "operator_display": "株式会社ザグザグ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2613,10 +2727,8 @@
   "address": "芦屋市海洋町４番11号ほか",
   "operator": "株式会社マルハチ",
   "retailer": "",
-  "content": "",
   "area_m2": 3360,
   "event_on": "2026-02-04",
-  "meeting": "第144回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/144gian.pdf"
   ],
@@ -2625,7 +2737,10 @@
   "operator_display": "株式会社マルハチ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2636,10 +2751,8 @@
   "address": "加東市社字宮ノ下1159番ほか",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1304,
   "event_on": "2026-02-27",
-  "meeting": "第145回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/145gian.pdf"
   ],
@@ -2648,7 +2761,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2659,10 +2775,8 @@
   "address": "川西市東畦野一丁目347番外",
   "operator": "株式会社さとう、株式会社コメリ",
   "retailer": "",
-  "content": "",
   "area_m2": 6543,
   "event_on": "2026-07-22",
-  "meeting": "第149回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/149_gian.pdf"
   ],
@@ -2671,7 +2785,10 @@
   "operator_display": "株式会社さとう、株式会社コメリ",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2682,10 +2799,8 @@
   "address": "淡路市浦字絵堂65番４外",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1309,
   "event_on": "2026-08-23",
-  "meeting": "第150回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/150_gian.pdf"
   ],
@@ -2694,7 +2809,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2705,10 +2823,8 @@
   "address": "三木市末広３丁目125番３外",
   "operator": "株式会社コスモス薬品",
   "retailer": "",
-  "content": "",
   "area_m2": 1297,
   "event_on": "2026-10-21",
-  "meeting": "第152回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/152_gian.pdf"
   ],
@@ -2717,7 +2833,10 @@
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2728,10 +2847,8 @@
   "address": "尼崎市塚口本町４丁目８番40号",
   "operator": "株式会社エディオン",
   "retailer": "",
-  "content": "",
   "area_m2": 2445,
   "event_on": "2026-11-01",
-  "meeting": "第152回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/152_gian.pdf"
   ],
@@ -2740,7 +2857,10 @@
   "operator_display": "株式会社エディオン",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -2751,10 +2871,8 @@
   "address": "高砂市曽根町字入喜濱2526番１外",
   "operator": "株式会社トライアルカンパニー",
   "retailer": "",
-  "content": "",
   "area_m2": 3432,
   "event_on": "2026-11-04",
-  "meeting": "第152回",
   "docs": [
    "https://web.pref.hyogo.lg.jp/ks21/documents/152_gian.pdf"
   ],
@@ -2763,6 +2881,9 @@
   "operator_display": "株式会社トライアルカンパニー",
   "operator_kind": "corp",
   "retailer_display": "",
-  "retailer_kind": "individual"
+  "retailer_kind": "individual",
+  "genbun_otoshita": [
+   "meeting"
+  ]
  }
 ]

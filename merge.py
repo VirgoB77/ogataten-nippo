@@ -35,6 +35,7 @@ from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import privacy
+from common import genbun   # 利用条件のある取得元の原文の欄を出さない（sources.json の genbun_dasanai）
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PARSED = os.path.join(HERE, "data", "parsed")
@@ -165,7 +166,10 @@ def norm_store(s):
 
 
 def filled(r):
-    return sum(1 for v in r.values() if v not in ("", None, [], 0, False))
+    # 原文の欄を落とした取り込みの行は、落とした欄（genbun.MARK に名前だけ残る）も数える。
+    # 数えないと土台が入れ替わり、ページの URL（土台の key）が変わる（common/genbun.py）
+    return (sum(1 for k, v in r.items() if k != genbun.MARK and v not in genbun.KARA)
+            + len(r.get(genbun.MARK) or []))
 
 
 def merge_across_sources(by_key):
@@ -393,6 +397,7 @@ def scrub_parsed():
     何度通しても同じ結果になるようにしてある。
     """
     changed = 0
+    dasanai = genbun.dasanai_ids()
     for path in sorted(glob.glob(os.path.join(PARSED, "**", "*.json"), recursive=True)):
         try:
             with open(path, encoding="utf-8") as f:
@@ -403,6 +408,8 @@ def scrub_parsed():
             continue
         before = json.dumps(rows, ensure_ascii=False, sort_keys=True)
         apply_privacy([r for r in rows if isinstance(r, dict)])
+        # 利用条件のある取得元の原文の欄も、ここで落とす。合流で空いた欄を埋める時にも入らなくなる
+        genbun.otosu(rows, dasanai)
         after = json.dumps(rows, ensure_ascii=False, sort_keys=True)
         if before != after:
             with open(path, "w", encoding="utf-8") as f:
@@ -778,7 +785,7 @@ def write_suspects(recs):
 def main():
     scrubbed = scrub_parsed()
     if scrubbed:
-        print(f"日ごとのファイル {scrubbed} 枚から氏名と地番を落とした（共通仕様3.1）")
+        print(f"日ごとのファイル {scrubbed} 枚から氏名と地番・原文の欄を落とした（共通仕様3.1・common/genbun.py）")
 
     by_key = {}
     latest_day = {}                     # 収集先ごとの、いちばん新しい保存日
@@ -851,6 +858,9 @@ def main():
     all_recs = sorted(by_key.values(),
                       key=lambda r: (r.get("notified_on") or "", r["source"], r["store"]), reverse=True)
 
+    # OCR の埋め（enrich_from_ocr）の後にもう一度。主の取得元が原文の欄を出さない取得元なら落とす。
+    # 土台を選ぶための印（genbun.MARK）は、ここで全部の記録から外す（data/all.json には出さない）
+    genbun.otosu(all_recs, genbun.dasanai_ids(), shirushi=False)
     hidden, addr_nakatta = apply_privacy(all_recs)
     unstamped = stamp_sources(all_recs)
     if unstamped:

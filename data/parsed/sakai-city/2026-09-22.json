@@ -9,27 +9,23 @@
   "operator": "株式会社ライフコーポレーション",
   "new_operator": "",
   "event_on": "2022-11-29",
-  "content": "",
   "review_from": "2022-08-08",
   "review_to": null,
-  "meeting": "令和4年 5月15日 令和4年 5月16日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和4年 10月24日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/r3shinsetsu5-1.files/lifehatsushiba.pdf"
   ],
-  "extra": {
-   "設置者対応": "―",
-   "勧告": "―",
-   "地域貢献活動計画書": "あり（PDF：78KB）"
-  },
   "source": "sakai-city",
   "key": "25da4ce7a524",
   "operator_display": "株式会社ライフコーポレーション",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -41,27 +37,23 @@
   "operator": "株式会社関西ケーズデンキ",
   "new_operator": "",
   "event_on": "2022-08-29",
-  "content": "",
   "review_from": "2022-05-23",
   "review_to": null,
-  "meeting": "令和4年 2月9日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和4年7月7日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/r3shinsetsu5-1.files/kezuchukan.pdf"
   ],
-  "extra": {
-   "設置者対応": "―",
-   "勧告": "―",
-   "地域貢献活動計画書": "あり（PDF：59KB）"
-  },
   "source": "sakai-city",
   "key": "aeebff226d80",
   "operator_display": "株式会社関西ケーズデンキ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -73,27 +65,23 @@
   "operator": "三井不動産株式会社",
   "new_operator": "",
   "event_on": "2022-11-01",
-  "content": "",
   "review_from": "2022-04-11",
   "review_to": null,
-  "meeting": "令和3年 12月10日 令和3年 12月11日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和4年7月7日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/r3shinsetsu5-1.files/miharakuroyamahigashi.pdf"
   ],
-  "extra": {
-   "設置者対応": "―",
-   "勧告": "―",
-   "地域貢献活動計画書": "あり（PDF：137KB）"
-  },
   "source": "sakai-city",
   "key": "15c2d7fc956e",
   "operator_display": "三井不動産株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -105,27 +93,23 @@
   "operator": "大和ハウスリアルティマネジメント株式会社",
   "new_operator": "",
   "event_on": "2022-07-18",
-  "content": "",
   "review_from": "2022-04-04",
   "review_to": null,
-  "meeting": "令和4年 1月9日 令和4年 1月11日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和4年7月7日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/r3shinsetsu5-1.files/manabemihara.pdf"
   ],
-  "extra": {
-   "設置者対応": "―",
-   "勧告": "―",
-   "地域貢献活動計画書": "あり（PDF：54KB）"
-  },
   "source": "sakai-city",
   "key": "9ee3eed8e04b",
   "operator_display": "大和ハウスリアルティマネジメント株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -137,27 +121,23 @@
   "operator": "大阪いずみ市民生活協同組合",
   "new_operator": "",
   "event_on": "2023-10-10",
-  "content": "",
   "review_from": "2023-06-26",
   "review_to": null,
-  "meeting": "令和5年 3月17日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和5年9月14日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/coopnonoi5-1.pdf"
   ],
-  "extra": {
-   "設置者対応": "―",
-   "勧告": "―",
-   "地域貢献活動計画書": "あり（PDF：89KB）"
-  },
   "source": "sakai-city",
   "key": "dc92dc090542",
   "operator_display": "大阪いずみ市民生活協同組合",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -169,27 +149,23 @@
   "operator": "株式会社バロー",
   "new_operator": "",
   "event_on": "2023-08-29",
-  "content": "",
   "review_from": "2023-05-22",
   "review_to": null,
-  "meeting": "令和5年 2月9日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和5年 8月28日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/baro-toyoda.pdf"
   ],
-  "extra": {
-   "設置者対応": "―",
-   "勧告": "―",
-   "地域貢献活動計画書": "あり（PDF：44KB）"
-  },
   "source": "sakai-city",
   "key": "3d5467650673",
   "operator_display": "株式会社バロー",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -201,27 +177,23 @@
   "operator": "株式会社NTT西日本アセット・プランニング",
   "new_operator": "",
   "event_on": "2023-08-29",
-  "content": "",
   "review_from": "2023-05-22",
   "review_to": null,
-  "meeting": "令和5年 2月15日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和5年 8月28日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/higashihatta.pdf"
   ],
-  "extra": {
-   "設置者対応": "―",
-   "勧告": "―",
-   "地域貢献活動計画書": "あり（PDF：48KB）"
-  },
   "source": "sakai-city",
   "key": "f4053c538f6e",
   "operator_display": "株式会社NTT西日本アセット・プランニング",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -233,27 +205,23 @@
   "operator": "住吉管財株式会社",
   "new_operator": "",
   "event_on": "2024-03-01",
-  "content": "",
   "review_from": "2023-11-14",
   "review_to": null,
-  "meeting": "令和5年 8月2日",
-  "citizen_opinion": "あり",
-  "city_opinion": "なし (令和6年 2月22日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/cosumosuhatusiba5-1.pdf"
   ],
-  "extra": {
-   "設置者対応": "ー",
-   "勧告": "ー",
-   "地域貢献活動計画書": "あり（PDF：82KB）"
-  },
   "source": "sakai-city",
   "key": "d89688e90abd",
   "operator_display": "住吉管財株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -265,27 +233,23 @@
   "operator": "株式会社 オークワ",
   "new_operator": "",
   "event_on": "2025-07-22",
-  "content": "",
   "review_from": "2025-04-07",
   "review_to": null,
-  "meeting": "令和6年 12月20日 令和6年 12月22日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし （令和7年6月3日）",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/o-kuwa-sakaisiekimae_tiikikouken.pdf"
   ],
-  "extra": {
-   "設 置 者 対 応": "ー",
-   "勧 告": "ー",
-   "地域貢 献活動 計画書": "あり（PDF：244KB）"
-  },
   "source": "sakai-city",
   "key": "70b1c22cc31c",
   "operator_display": "株式会社 オークワ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -297,27 +261,23 @@
   "operator": "株式会社 ネクステージ",
   "new_operator": "",
   "event_on": "2025-07-01",
-  "content": "",
   "review_from": "2025-03-17",
   "review_to": null,
-  "meeting": "令和6年 12月18日 令和6年 12月22日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし （令和7年5月29日）",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/univers-sakai_5-1.pdf"
   ],
-  "extra": {
-   "設 置 者 対 応": "ー",
-   "勧 告": "ー",
-   "地域貢 献活動 計画書": "あり（PDF：228KB）"
-  },
   "source": "sakai-city",
   "key": "833b6f1eb5e7",
   "operator_display": "株式会社 ネクステージ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -329,27 +289,23 @@
   "operator": "株式会社 ネクステージ",
   "new_operator": "",
   "event_on": "2025-07-01",
-  "content": "",
   "review_from": "2025-03-17",
   "review_to": null,
-  "meeting": "令和6年 12月20日 令和6年 12月22日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし （令和7年5月29日）",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/suvland-sakai.pdf"
   ],
-  "extra": {
-   "設 置 者 対 応": "ー",
-   "勧 告": "ー",
-   "地域貢 献活動 計画書": "あり（PDF：250KB）"
-  },
   "source": "sakai-city",
   "key": "eefd5271017e",
   "operator_display": "株式会社 ネクステージ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -361,27 +317,23 @@
   "operator": "株式会社 松源",
   "new_operator": "",
   "event_on": "2025-06-19",
-  "content": "",
   "review_from": "2025-03-03",
   "review_to": null,
-  "meeting": "令和6年 12月4日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし （令和7年5月28日）",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/matugen-takakuradai_5-1.pdf"
   ],
-  "extra": {
-   "設 置 者 対 応": "ー",
-   "勧 告": "ー",
-   "地域貢 献活動 計画書": "あり（PDF：176KB）"
-  },
   "source": "sakai-city",
   "key": "f18de0706927",
   "operator_display": "株式会社 松源",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -393,25 +345,22 @@
   "operator": "株式会社 コスモス薬品",
   "new_operator": "",
   "event_on": "2026-11-12",
-  "content": "",
   "review_from": "2026-08-03",
   "review_to": null,
-  "meeting": "令和8年 4月14日",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/tiikikouken_dc-fukainakamati_5-1.pdf"
   ],
-  "extra": {
-   "地域貢 献活動 計画書": "あり（PDF：229KB）"
-  },
   "source": "sakai-city",
   "key": "4d14d6e97ed4",
   "operator_display": "株式会社 コスモス薬品",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -423,25 +372,22 @@
   "operator": "株式会社関西ケーズデンキ",
   "new_operator": "",
   "event_on": "2026-11-03",
-  "content": "",
   "review_from": "2026-07-13",
   "review_to": null,
-  "meeting": "令和8年 3月24日",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/ks-daisen_5-1.pdf"
   ],
-  "extra": {
-   "地域貢 献活動 計画書": "あり（PDF：343KB）"
-  },
   "source": "sakai-city",
   "key": "a8ded0739acb",
   "operator_display": "株式会社関西ケーズデンキ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -453,25 +399,22 @@
   "operator": "株式会社 ライフコーポレーション",
   "new_operator": "",
   "event_on": "2026-11-03",
-  "content": "",
   "review_from": "2026-07-13",
   "review_to": null,
-  "meeting": "令和8年 3月26日 令和8年 3月29日",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/life-daisen_5-1.pdf"
   ],
-  "extra": {
-   "地域貢 献活動 計画書": "あり（PDF：333KB）"
-  },
   "source": "sakai-city",
   "key": "73cba85a0915",
   "operator_display": "株式会社 ライフコーポレーション",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -483,25 +426,22 @@
   "operator": "株式会社 ヤマダデンキ",
   "new_operator": "",
   "event_on": "2026-12-01",
-  "content": "",
   "review_from": "2026-07-13",
   "review_to": null,
-  "meeting": "令和8年 4月17日 令和8年 4月18日",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/tekkland-minamisima_5-1.pdf"
   ],
-  "extra": {
-   "地域貢 献活動 計画書": "あり（PDF：214KB）"
-  },
   "source": "sakai-city",
   "key": "b65a7bfbd3ea",
   "operator_display": "株式会社 ヤマダデンキ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -513,27 +453,23 @@
   "operator": "大阪いずみ市民生活協同組合",
   "new_operator": "",
   "event_on": "2026-06-11",
-  "content": "",
   "review_from": "2026-02-24",
   "review_to": null,
-  "meeting": "令和7年 11月6日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし（令和8年3月26日）",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/coop-tukunoten.pdf"
   ],
-  "extra": {
-   "設 置 者 対 応": "ー",
-   "勧 告": "ー",
-   "地域貢 献活動 計画書": "あり（PDF：65KB）"
-  },
   "source": "sakai-city",
   "key": "0fee8d9ef4b3",
   "operator_display": "大阪いずみ市民生活協同組合",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -545,25 +481,22 @@
   "operator": "株式会社コスモス薬品",
   "new_operator": "",
   "event_on": "2027-02-13",
-  "content": "",
   "review_from": "2026-10-26",
   "review_to": null,
-  "meeting": "令和8年 7月21日",
-  "citizen_opinion": "あり",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/chiikikouken_dcsakaitakao.pdf"
   ],
-  "extra": {
-   "地域貢 献活動 計画書": "あり（PDF：648KB）"
-  },
   "source": "sakai-city",
   "key": "481a8b789a19",
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第5条第1項",
@@ -575,25 +508,21 @@
   "operator": "株式会社コスモス薬品",
   "new_operator": "",
   "event_on": "2027-02-13",
-  "content": "",
   "review_from": "2026-10-26",
   "review_to": null,
-  "meeting": "令和8年 8月6日",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/chiikikouken_dchanndanisimati.pdf"
   ],
-  "extra": {
-   "地域貢 献活動 計画書": "あり（PDF：321KB）"
-  },
   "source": "sakai-city",
   "key": "6421bcfb318e",
   "operator_display": "株式会社コスモス薬品",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -605,20 +534,18 @@
   "operator": "株式会社ケーヨー",
   "new_operator": "DCM株式会社",
   "event_on": "2024-09-01",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "吸収合併のため",
   "docs": [],
   "source": "sakai-city",
   "key": "6f702ab50871",
   "operator_display": "株式会社ケーヨー",
   "operator_kind": "corp",
   "new_operator_display": "DCM株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -630,20 +557,18 @@
   "operator": "三井住友トラスト・パナソニックファイナンス株式会社 株式会社キリン堂",
   "new_operator": "株式会社関西スーパーマーケット 株式会社キリン堂",
   "event_on": "2020-04-21",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物譲渡のため",
   "docs": [],
   "source": "sakai-city",
   "key": "9b86008e32b2",
   "operator_display": "三井住友トラスト・パナソニックファイナンス株式会社 株式会社キリン堂",
   "operator_kind": "corp",
   "new_operator_display": "株式会社関西スーパーマーケット 株式会社キリン堂",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -655,13 +580,8 @@
   "operator": "",
   "new_operator": "株式会社正龍コーポレーション",
   "event_on": "2016-02-18",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "売買のため",
   "docs": [],
   "source": "sakai-city",
   "key": "fcbd6f8a43a3",
@@ -669,7 +589,10 @@
   "operator_kind": "individual",
   "new_operator_display": "株式会社正龍コーポレーション",
   "new_operator_kind": "corp",
-  "address_redacted": true
+  "address_redacted": true,
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -681,20 +604,18 @@
   "operator": "株式会社ビバホーム",
   "new_operator": "アークランズ株式会社",
   "event_on": "2022-09-01",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "吸収合併のため",
   "docs": [],
   "source": "sakai-city",
   "key": "d107da4e2b0f",
   "operator_display": "株式会社ビバホーム",
   "operator_kind": "corp",
   "new_operator_display": "アークランズ株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -706,20 +627,18 @@
   "operator": "株式会社カズ・インターナショナル",
   "new_operator": "伊勢住宅株式会社",
   "event_on": "2023-02-27",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "売買のため",
   "docs": [],
   "source": "sakai-city",
   "key": "142f12c8c068",
   "operator_display": "株式会社カズ・インターナショナル",
   "operator_kind": "corp",
   "new_operator_display": "伊勢住宅株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -731,20 +650,18 @@
   "operator": "大和ハウスリアルティマネジメント株式会社",
   "new_operator": "リコーリース株式会社",
   "event_on": "2022-07-29",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "売買のため",
   "docs": [],
   "source": "sakai-city",
   "key": "d19cf56426bb",
   "operator_display": "大和ハウスリアルティマネジメント株式会社",
   "operator_kind": "corp",
   "new_operator_display": "リコーリース株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -756,20 +673,18 @@
   "operator": "イズミヤ株式会社",
   "new_operator": "株式会社エイチ・ツー・オー商業開発",
   "event_on": "2020-04-01",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "会社分割のため",
   "docs": [],
   "source": "sakai-city",
   "key": "75d23115f577",
   "operator_display": "イズミヤ株式会社",
   "operator_kind": "corp",
   "new_operator_display": "株式会社エイチ・ツー・オー商業開発",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -781,20 +696,18 @@
   "operator": "三菱UFJリース株式会社",
   "new_operator": "MULプロパティ株式会社",
   "event_on": "2020-12-01",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物売却のため",
   "docs": [],
   "source": "sakai-city",
   "key": "bb6e98a4ca09",
   "operator_display": "三菱UFJリース株式会社",
   "operator_kind": "corp",
   "new_operator_display": "MULプロパティ株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -806,20 +719,18 @@
   "operator": "株式会社山陽マルナカ",
   "new_operator": "株式会社ダイエー",
   "event_on": "2019-03-01",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "会社分割のため",
   "docs": [],
   "source": "sakai-city",
   "key": "d494494bcd3d",
   "operator_display": "株式会社山陽マルナカ",
   "operator_kind": "corp",
   "new_operator_display": "株式会社ダイエー",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -831,20 +742,18 @@
   "operator": "ダイワロイヤル株式会社",
   "new_operator": "三井住友トラスト・パナソニックファイナンス株式会社",
   "event_on": "2020-10-22",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物売却のため",
   "docs": [],
   "source": "sakai-city",
   "key": "1854b9e8c04e",
   "operator_display": "ダイワロイヤル株式会社",
   "operator_kind": "corp",
   "new_operator_display": "三井住友トラスト・パナソニックファイナンス株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -856,20 +765,18 @@
   "operator": "第一紡績株式会社",
   "new_operator": "株式会社わたらせ温泉",
   "event_on": "2020-08-17",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "26399db9de9b",
   "operator_display": "第一紡績株式会社",
   "operator_kind": "corp",
   "new_operator_display": "株式会社わたらせ温泉",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -881,20 +788,18 @@
   "operator": "新金岡商業協同組合 イオンリテール株式会社",
   "new_operator": "イオンリテール株式会社",
   "event_on": "2019-07-01",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "大規模小売店舗譲渡のため",
   "docs": [],
   "source": "sakai-city",
   "key": "924c7fcb3f3a",
   "operator_display": "新金岡商業協同組合 イオンリテール株式会社",
   "operator_kind": "corp",
   "new_operator_display": "イオンリテール株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -906,20 +811,18 @@
   "operator": "株式会社日本エスコン",
   "new_operator": "みずほ信託銀行株式会社",
   "event_on": "2020-02-04",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "113a6c786fad",
   "operator_display": "株式会社日本エスコン",
   "operator_kind": "corp",
   "new_operator_display": "みずほ信託銀行株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -931,20 +834,18 @@
   "operator": "株式会社オージースポーツ",
   "new_operator": "株式会社日本エスコン",
   "event_on": "2020-01-21",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "febda204c20a",
   "operator_display": "株式会社オージースポーツ",
   "operator_kind": "corp",
   "new_operator_display": "株式会社日本エスコン",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -956,20 +857,18 @@
   "operator": "株式会社オージーキャピタル",
   "new_operator": "株式会社オージースポーツ",
   "event_on": "2011-03-31",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "de536912d91b",
   "operator_display": "株式会社オージーキャピタル",
   "operator_kind": "corp",
   "new_operator_display": "株式会社オージースポーツ",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -981,20 +880,18 @@
   "operator": "オリックス・インテリア株式会社",
   "new_operator": "大和情報サービス株式会社",
   "event_on": "2018-12-07",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "f6c319ecdddd",
   "operator_display": "オリックス・インテリア株式会社",
   "operator_kind": "corp",
   "new_operator_display": "大和情報サービス株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -1006,20 +903,18 @@
   "operator": "アーク不動産株式会社",
   "new_operator": "三菱UFJ信託銀行株式会社",
   "event_on": "2018-10-29",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "6a9ff73245d4",
   "operator_display": "アーク不動産株式会社",
   "operator_kind": "corp",
   "new_operator_display": "三菱UFJ信託銀行株式会社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -1031,20 +926,18 @@
   "operator": "株式会社やまたけ",
   "new_operator": "株式会社ホリーホック",
   "event_on": "2004-09-14",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "1123749e31e8",
   "operator_display": "株式会社やまたけ",
   "operator_kind": "corp",
   "new_operator_display": "株式会社ホリーホック",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第11条第3項",
@@ -1056,20 +949,18 @@
   "operator": "三井住友信託銀行株式会社",
   "new_operator": "大阪府住宅供給公社",
   "event_on": "2018-04-01",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "建物所有権移転による建物設置者の変更のため",
   "docs": [],
   "source": "sakai-city",
   "key": "5f36d8292e13",
   "operator_display": "三井住友信託銀行株式会社",
   "operator_kind": "corp",
   "new_operator_display": "大阪府住宅供給公社",
-  "new_operator_kind": "corp"
+  "new_operator_kind": "corp",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1081,27 +972,24 @@
   "operator": "株式会社オークワ",
   "new_operator": "",
   "event_on": "2023-04-30",
-  "content": "駐車場の出入口の数及び位置",
   "review_from": "2023-06-05",
   "review_to": null,
-  "meeting": "令和5年 3月1日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和5年9月5日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/okuwamihara6-2.pdf"
   ],
-  "extra": {
-   "設置者対応": "ー",
-   "勧告": "ー",
-   "地域貢献活動計画書": "あり（PDF：57KB）"
-  },
   "source": "sakai-city",
   "key": "e5616fbfae02",
   "operator_display": "株式会社オークワ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "content",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1113,27 +1001,24 @@
   "operator": "三菱UFJ 信託銀行 株式会社",
   "new_operator": "",
   "event_on": "2024-11-26",
-  "content": "駐車場の位置及び収容台数、駐車場の出入口の数及び位置",
   "review_from": "2024-08-05",
   "review_to": null,
-  "meeting": "令和6年 5月14日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和6年 11月21日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/life-fukuizumi_6-2.pdf"
   ],
-  "extra": {
-   "設置者対応": "ー",
-   "勧告": "ー",
-   "地域貢献活動計画書": "あり（PDF：282KB）"
-  },
   "source": "sakai-city",
   "key": "40b4b227e9a5",
   "operator_display": "三菱UFJ 信託銀行 株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "content",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1145,27 +1030,24 @@
   "operator": "株式会社オートバックスセブン ダイレックス株式会社",
   "new_operator": "",
   "event_on": "2024-03-08",
-  "content": "店舗面積の合計、駐車場の位置及び収容台数等",
   "review_from": "2023-11-28",
   "review_to": null,
-  "meeting": "令和5年 8月30日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし (令和6年 2月22日)",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/superautobacs-direxharayamadai6-2.pdf"
   ],
-  "extra": {
-   "設置者対応": "ー",
-   "勧告": "ー",
-   "地域貢献活動計画書": "あり（PDF：206KB）"
-  },
   "source": "sakai-city",
   "key": "9e1e5f34edd2",
   "operator_display": "株式会社オートバックスセブン ダイレックス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "content",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第6条第2項",
@@ -1177,27 +1059,24 @@
   "operator": "南海電気鉄道株式会社",
   "new_operator": "",
   "event_on": "2026-02-01",
-  "content": "駐車場の位置及び収容台数、開店・閉店時刻等",
   "review_from": "2025-12-22",
   "review_to": null,
-  "meeting": "令和7年 9月19日",
-  "citizen_opinion": "なし",
-  "city_opinion": "なし（令和8年3月27日）",
-  "note": "",
   "docs": [
    "https://www.city.sakai.lg.jp/sangyo/shienyuushi/kojoricchi/daikibo/todokede/index.files/takashimaya-sakaiten_6-2.pdf"
   ],
-  "extra": {
-   "設 置 者 対 応": "ー",
-   "勧 告": "ー",
-   "地域貢献活動計画書": "あり（PDF：59KB）"
-  },
   "source": "sakai-city",
   "key": "ab5127e40436",
   "operator_display": "南海電気鉄道株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "city_opinion",
+   "content",
+   "extra",
+   "meeting"
+  ]
  },
  {
   "article": "第6条第5項",
@@ -1209,20 +1088,18 @@
   "operator": "南海電気鉄道株式会社",
   "new_operator": "",
   "event_on": "2022-04-04",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "店舗構成見直しのため",
   "docs": [],
   "source": "sakai-city",
   "key": "36331f2d1ccd",
   "operator_display": "南海電気鉄道株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第6条第5項",
@@ -1234,20 +1111,18 @@
   "operator": "株式会社エスコン",
   "new_operator": "",
   "event_on": "2025-06-15",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "現店舗を閉鎖し、建て替えを行うため",
   "docs": [],
   "source": "sakai-city",
   "key": "b57130527089",
   "operator_display": "株式会社エスコン",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第6条第5項",
@@ -1259,20 +1134,18 @@
   "operator": "有限会社サン・ローヤル",
   "new_operator": "",
   "event_on": "2025-07-31",
-  "content": "",
   "review_from": null,
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "事業規模に応じた店舗面積とするため",
   "docs": [],
   "source": "sakai-city",
   "key": "b11ef0c2847b",
   "operator_display": "有限会社サン・ローヤル",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "note"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1284,20 +1157,19 @@
   "operator": "株式会社パンジョ",
   "new_operator": "",
   "event_on": "2022-03-01",
-  "content": "大規模小売店舗の名称及び小売業を行う者の名称等",
   "review_from": "2022-07-18",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "b93fb54b65cc",
   "operator_display": "株式会社パンジョ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1309,20 +1181,19 @@
   "operator": "株式会社ダイエー",
   "new_operator": "",
   "event_on": "2021-12-01",
-  "content": "大規模小売店舗の名称",
   "review_from": "2022-05-23",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "f73a61cde5f9",
   "operator_display": "株式会社ダイエー",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1334,20 +1205,19 @@
   "operator": "三菱HCキャピタルプロパティ株式会社",
   "new_operator": "",
   "event_on": "2021-10-01",
-  "content": "大規模小売店舗の設置する者の名称及び小売業を行う者の名称等",
   "review_from": "2022-04-04",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "daff5f0a4a12",
   "operator_display": "三菱HCキャピタルプロパティ株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1359,20 +1229,19 @@
   "operator": "大和ハウスリアルティマネジメント株式会社",
   "new_operator": "",
   "event_on": "2021-04-01",
-  "content": "大規模小売店舗の設置する者の氏名又は名称等及び小売業を行う者の名称等",
   "review_from": "2022-04-04",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "ccc5918c8cb5",
   "operator_display": "大和ハウスリアルティマネジメント株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1384,20 +1253,19 @@
   "operator": "株式会社パン・パシフィック・インターナショナルホールディングス",
   "new_operator": "",
   "event_on": "2009-09-25",
-  "content": "大規模小売店舗の設置する者の氏名又は名称等及び小売業を行う者の名称等",
   "review_from": "2022-03-01",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "3db450d75027",
   "operator_display": "株式会社パン・パシフィック・インターナショナルホールディングス",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1409,20 +1277,19 @@
   "operator": "株式会社ビバホーム",
   "new_operator": "",
   "event_on": "2021-04-01",
-  "content": "大規模小売店舗の名称等及び設置者の代表者変更及び小売業を行う者の名称等",
   "review_from": "2022-02-01",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "608b914bcca9",
   "operator_display": "株式会社ビバホーム",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1434,20 +1301,19 @@
   "operator": "イオンリテール株式会社",
   "new_operator": "",
   "event_on": "2021-07-14",
-  "content": "大規模小売店舗の名称及び小売業を行う者の名称等",
   "review_from": "2021-12-06",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "6c34da17e965",
   "operator_display": "イオンリテール株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1459,20 +1325,19 @@
   "operator": "株式会社わたらせ温泉",
   "new_operator": "",
   "event_on": "2021-07-01",
-  "content": "小売業を行う者の名称等",
   "review_from": "2021-11-30",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "d2952adcb095",
   "operator_display": "株式会社わたらせ温泉",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1484,20 +1349,19 @@
   "operator": "株式会社ダイエー",
   "new_operator": "",
   "event_on": "2019-03-01",
-  "content": "大規模小売店舗の名称及び小売業を行う者の名称等",
   "review_from": "2021-11-16",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "22f02f560e81",
   "operator_display": "株式会社ダイエー",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1509,20 +1373,19 @@
   "operator": "大阪府住宅供給公社",
   "new_operator": "",
   "event_on": "2020-04-01",
-  "content": "設置者の代表者変更及び小売業を行う者の名称等",
   "review_from": "2021-11-09",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "1e2e15abd86c",
   "operator_display": "大阪府住宅供給公社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1534,20 +1397,19 @@
   "operator": "ウエルシア薬局株式会社 株式会社しまむら",
   "new_operator": "",
   "event_on": "2016-06-08",
-  "content": "大規模小売店舗の名称及び設置者の代表者変更等",
   "review_from": "2021-11-02",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "90324c21124b",
   "operator_display": "ウエルシア薬局株式会社 株式会社しまむら",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1559,20 +1421,19 @@
   "operator": "合同会社西友",
   "new_operator": "",
   "event_on": "2021-03-01",
-  "content": "設置者の代表者変更及び小売業を行う者の名称等",
   "review_from": "2021-11-02",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "c8b262102a8f",
   "operator_display": "合同会社西友",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1584,20 +1445,19 @@
   "operator": "合同会社西友",
   "new_operator": "",
   "event_on": "2021-03-01",
-  "content": "設置者の代表者変更及び小売業を行う者の名称等",
   "review_from": "2021-11-02",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "fc716ff681d8",
   "operator_display": "合同会社西友",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1609,20 +1469,19 @@
   "operator": "三井住友トラスト・パナソニックファイナンス株式会社",
   "new_operator": "",
   "event_on": "2021-04-01",
-  "content": "大規模小売店舗の名称及び設置者の代表者変更等",
   "review_from": "2021-09-14",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "b3b9b9758527",
   "operator_display": "三井住友トラスト・パナソニックファイナンス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1634,20 +1493,19 @@
   "operator": "三菱UFJ信託銀行 株式会社",
   "new_operator": "",
   "event_on": "2005-06-30",
-  "content": "設置者代表者、小売業を行う者の氏名又は名称等",
   "review_from": "2024-08-05",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "f2629649b28f",
   "operator_display": "三菱UFJ信託銀行 株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1659,20 +1517,19 @@
   "operator": "三井不動産株式会社",
   "new_operator": "",
   "event_on": "2023-04-01",
-  "content": "設置者代表者、小売業を行う者の氏名又は名称等",
   "review_from": "2024-08-05",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "3b1b2013a5de",
   "operator_display": "三井不動産株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1684,20 +1541,19 @@
   "operator": "株式会社パンジョ",
   "new_operator": "",
   "event_on": "2024-03-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2024-08-05",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "3d2f669abc7b",
   "operator_display": "株式会社パンジョ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1709,20 +1565,19 @@
   "operator": "株式会社ダイエー",
   "new_operator": "",
   "event_on": "2022-03-01",
-  "content": "大規模小売店舗の設置者・小売業を行う者の代表者",
   "review_from": "2024-07-01",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "8f6c5ada2467",
   "operator_display": "株式会社ダイエー",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1734,20 +1589,19 @@
   "operator": "株式会社ダイエー",
   "new_operator": "",
   "event_on": "2022-03-01",
-  "content": "大規模小売店舗の設置者・小売業を行う者の氏名又は名称等",
   "review_from": "2024-07-01",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "b5b96934b66c",
   "operator_display": "株式会社ダイエー",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1759,20 +1613,19 @@
   "operator": "三菱HCキャピタルエステートプラス株式会社",
   "new_operator": "",
   "event_on": "2023-10-01",
-  "content": "大規模小売店舗の設置者の氏名又は名称",
   "review_from": "2024-06-03",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "69eada87bb9b",
   "operator_display": "三菱HCキャピタルエステートプラス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1784,20 +1637,19 @@
   "operator": "大和ハウスリアルティマネジメント株式会社",
   "new_operator": "",
   "event_on": "2023-04-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2024-05-27",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "9e3431921235",
   "operator_display": "大和ハウスリアルティマネジメント株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1809,20 +1661,19 @@
   "operator": "アークランズ株式会社",
   "new_operator": "",
   "event_on": "2022-09-01",
-  "content": "大規模小売店舗の名称及び設置者・小売業を行う者の氏名又は名称等",
   "review_from": "2024-03-11",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "d18a6a35ff91",
   "operator_display": "アークランズ株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1834,20 +1685,19 @@
   "operator": "株式会社西友",
   "new_operator": "",
   "event_on": "2022-04-01",
-  "content": "大規模小売店舗の設置者・小売業を行う者の氏名又は名称等",
   "review_from": "2024-02-13",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "53ac4bcf2d00",
   "operator_display": "株式会社西友",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1859,20 +1709,19 @@
   "operator": "株式会社西友",
   "new_operator": "",
   "event_on": "2023-05-08",
-  "content": "大規模小売店舗の設置者・小売業を行う者の氏名又は名称等",
   "review_from": "2024-02-13",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "47649e7dce93",
   "operator_display": "株式会社西友",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1884,20 +1733,19 @@
   "operator": "株式会社わたらせ温泉",
   "new_operator": "",
   "event_on": "2023-07-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2024-01-22",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "83a794d1e928",
   "operator_display": "株式会社わたらせ温泉",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1909,20 +1757,19 @@
   "operator": "アークランズ株式会社",
   "new_operator": "",
   "event_on": "2022-09-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2023-12-18",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "334be85b95c8",
   "operator_display": "アークランズ株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1934,20 +1781,19 @@
   "operator": "株式会社オートバックスセブン ダイレックス株式会社",
   "new_operator": "",
   "event_on": "2024-03-08",
-  "content": "大規模小売店舗の名称及び設置者・小売業を行う者の氏名又は名称等",
   "review_from": "2023-11-28",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "ba880ace78ec",
   "operator_display": "株式会社オートバックスセブン ダイレックス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1959,20 +1805,19 @@
   "operator": "株式会社オートバックスセブン",
   "new_operator": "",
   "event_on": "2022-06-23",
-  "content": "設置者代表者変更",
   "review_from": "2023-11-14",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "9151f2e4b9f9",
   "operator_display": "株式会社オートバックスセブン",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -1984,20 +1829,19 @@
   "operator": "みずほ信託銀行株式会社",
   "new_operator": "",
   "event_on": "2023-04-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2023-10-10",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "f42889b3c585",
   "operator_display": "みずほ信託銀行株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2009,20 +1853,19 @@
   "operator": "株式会社パンジョ",
   "new_operator": "",
   "event_on": "2025-03-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2025-08-04",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "5f12f550b1c7",
   "operator_display": "株式会社パンジョ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2034,20 +1877,19 @@
   "operator": "株式会社パン・パシフィック・インターナショナルホールディングス",
   "new_operator": "",
   "event_on": "2024-09-27",
-  "content": "設置者住所",
   "review_from": "2025-07-28",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "7db6f7f52b89",
   "operator_display": "株式会社パン・パシフィック・インターナショナルホールディングス",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2059,20 +1901,19 @@
   "operator": "大阪府住宅供給公社",
   "new_operator": "",
   "event_on": "2024-11-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2025-04-21",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "fc6c241f3313",
   "operator_display": "大阪府住宅供給公社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2084,20 +1925,19 @@
   "operator": "DCM株式会社",
   "new_operator": "",
   "event_on": "2024-09-01",
-  "content": "大規模小売店舗の名称及び小売業を行う者の氏名又は名称等",
   "review_from": "2025-04-21",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "2d2a8152ab75",
   "operator_display": "DCM株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2109,20 +1949,19 @@
   "operator": "南海電気鉄道株式会社",
   "new_operator": "",
   "event_on": "2023-06-20",
-  "content": "設置者代表者、小売業を行う者の氏名又は名称等",
   "review_from": "2025-04-14",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "c04f43de848e",
   "operator_display": "南海電気鉄道株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2134,20 +1973,19 @@
   "operator": "みずほ信託銀行株式会社",
   "new_operator": "",
   "event_on": "2024-04-01",
-  "content": "設置者代表者、小売業を行う者の氏名又は名称等",
   "review_from": "2025-03-24",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "210214e465ae",
   "operator_display": "みずほ信託銀行株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2159,20 +1997,19 @@
   "operator": "三井住友トラスト・パナソニックファイナンス株式会社",
   "new_operator": "",
   "event_on": "2024-04-01",
-  "content": "設置者代表者",
   "review_from": "2025-03-17",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "151277289492",
   "operator_display": "三井住友トラスト・パナソニックファイナンス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2184,20 +2021,19 @@
   "operator": "大和ハウスリアルティマネジメント株式会社",
   "new_operator": "",
   "event_on": "2024-02-28",
-  "content": "設置者住所、小売業を行う者の氏名又は名称等",
   "review_from": "2025-02-04",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "66e2950ddf99",
   "operator_display": "大和ハウスリアルティマネジメント株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2209,20 +2045,19 @@
   "operator": "三井住友信託銀行株式会社",
   "new_operator": "",
   "event_on": "2021-04-01",
-  "content": "設置者代表者、小売業を行う者の氏名又は名称等",
   "review_from": "2025-02-04",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "1cb014d95008",
   "operator_display": "三井住友信託銀行株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2234,20 +2069,19 @@
   "operator": "株式会社オートバックスセブン ダイレックス株式会社",
   "new_operator": "",
   "event_on": "2024-03-01",
-  "content": "設置者代表者、小売業を行う者の代表者",
   "review_from": "2025-02-04",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "0f58d4568ea1",
   "operator_display": "株式会社オートバックスセブン ダイレックス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2259,20 +2093,19 @@
   "operator": "株式会社わたらせ温泉",
   "new_operator": "",
   "event_on": "2024-08-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2025-01-14",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "86955fbdedec",
   "operator_display": "株式会社わたらせ温泉",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2284,20 +2117,19 @@
   "operator": "イオンモール株式会社",
   "new_operator": "",
   "event_on": "2024-05-23",
-  "content": "設置者代表者、小売業を行う者の氏名又は名称等",
   "review_from": "2024-12-09",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "d8767eef7a68",
   "operator_display": "イオンモール株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2309,20 +2141,19 @@
   "operator": "株式会社関西スーパーマーケット 株式会社キリン堂",
   "new_operator": "",
   "event_on": "2015-04-27",
-  "content": "小売業を行う者の代表者",
   "review_from": "2024-11-26",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "a18e4421e88f",
   "operator_display": "株式会社関西スーパーマーケット 株式会社キリン堂",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2334,20 +2165,19 @@
   "operator": "三菱HCキャピタルエステートプラス株式会社",
   "new_operator": "",
   "event_on": "2024-04-01",
-  "content": "設置者代表者",
   "review_from": "2024-10-28",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "dbc77b0dce35",
   "operator_display": "三菱HCキャピタルエステートプラス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2359,20 +2189,19 @@
   "operator": "みずほ信託銀行 株式会社",
   "new_operator": "",
   "event_on": "2024-04-01",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2024-08-26",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "980d41a72b05",
   "operator_display": "みずほ信託銀行 株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2384,20 +2213,19 @@
   "operator": "株式会社パンジョ",
   "new_operator": "",
   "event_on": "2026-03-01",
-  "content": "小売業を行う者の代表者等",
   "review_from": "2026-08-03",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "e2f0403ad03e",
   "operator_display": "株式会社パンジョ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2409,20 +2237,19 @@
   "operator": "株式会社関西ケーズデンキ",
   "new_operator": "",
   "event_on": "2025-06-19",
-  "content": "設置者、小売業を行う者の代表者",
   "review_from": "2026-07-27",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "cb76cef5ab61",
   "operator_display": "株式会社関西ケーズデンキ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2434,20 +2261,19 @@
   "operator": "株式会社関西ケーズデンキ",
   "new_operator": "",
   "event_on": "2025-06-19",
-  "content": "設置者、小売業を行う者の代表者",
   "review_from": "2026-07-27",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "a2e19522b277",
   "operator_display": "株式会社関西ケーズデンキ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2459,20 +2285,19 @@
   "operator": "トモエ地所株式会社",
   "new_operator": "",
   "event_on": "2025-06-19",
-  "content": "小売業を行う者の代表者",
   "review_from": "2026-07-27",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "e6b1d5aff2e6",
   "operator_display": "トモエ地所株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2484,20 +2309,19 @@
   "operator": "株式会社エスコン",
   "new_operator": "",
   "event_on": "2025-07-01",
-  "content": "設置者の名称",
   "review_from": "2026-07-13",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "2a064053ee6c",
   "operator_display": "株式会社エスコン",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2509,20 +2333,19 @@
   "operator": "リコーリース株式会社",
   "new_operator": "",
   "event_on": "2025-07-22",
-  "content": "設置者の住所",
   "review_from": "2026-05-11",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "c21c3eaecd49",
   "operator_display": "リコーリース株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2534,20 +2357,19 @@
   "operator": "株式会社NTT西日本アセット・プランニング",
   "new_operator": "",
   "event_on": "2025-06-16",
-  "content": "設置者の代表者",
   "review_from": "2026-05-11",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "61308a1a88f3",
   "operator_display": "株式会社NTT西日本アセット・プランニング",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2559,20 +2381,19 @@
   "operator": "三井住友トラスト・パナソニックファイナンス株式会社",
   "new_operator": "",
   "event_on": "2025-04-01",
-  "content": "小売業を行う者の代表者",
   "review_from": "2026-04-13",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "8f72beb0480c",
   "operator_display": "三井住友トラスト・パナソニックファイナンス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2584,20 +2405,19 @@
   "operator": "株式会社パン・パシフィック・インターナショナルホールディングス",
   "new_operator": "",
   "event_on": "2025-09-26",
-  "content": "設置者、小売業を行う者の代表者",
   "review_from": "2026-03-30",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "274765443178",
   "operator_display": "株式会社パン・パシフィック・インターナショナルホールディングス",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2609,20 +2429,19 @@
   "operator": "大和ハウスリアルティマネジメント株式会社",
   "new_operator": "",
   "event_on": "2025-09-26",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2026-02-17",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "305d005f4a0c",
   "operator_display": "大和ハウスリアルティマネジメント株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2634,20 +2453,19 @@
   "operator": "イオンモール株式会社",
   "new_operator": "",
   "event_on": "2025-09-19",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2026-02-10",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "6ba6e4025869",
   "operator_display": "イオンモール株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2659,20 +2477,19 @@
   "operator": "株式会社オークワ",
   "new_operator": "",
   "event_on": "2025-08-28",
-  "content": "大規模小売店舗の名称、小売業を行う者の氏名又は名称等",
   "review_from": "2026-02-10",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "a8963c08491f",
   "operator_display": "株式会社オークワ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2684,20 +2501,19 @@
   "operator": "イオンリテール株式会社",
   "new_operator": "",
   "event_on": "2025-03-01",
-  "content": "設置者、小売業を行う者の代表者",
   "review_from": "2026-01-13",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "45e4e4c2b58e",
   "operator_display": "イオンリテール株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2709,20 +2525,19 @@
   "operator": "株式会社わたらせ温泉",
   "new_operator": "",
   "event_on": "2025-04-26",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2025-12-01",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "80d5ed1fe867",
   "operator_display": "株式会社わたらせ温泉",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2734,20 +2549,19 @@
   "operator": "株式会社NTT西日本アセット・プランニング",
   "new_operator": "",
   "event_on": "2023-08-28",
-  "content": "大規模小売店舗の名称、小売業を行う者の氏名又は名称等",
   "review_from": "2025-10-27",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "68ae595b5423",
   "operator_display": "株式会社NTT西日本アセット・プランニング",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2759,20 +2573,19 @@
   "operator": "株式会社ハヤブサ",
   "new_operator": "",
   "event_on": "2025-03-25",
-  "content": "小売業を行う者の氏名又は名称等",
   "review_from": "2025-10-06",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "2acffc5f2f93",
   "operator_display": "株式会社ハヤブサ",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2784,20 +2597,19 @@
   "operator": "上新電機株式会社",
   "new_operator": "",
   "event_on": "2020-11-13",
-  "content": "大規模小売店舗の名称",
   "review_from": "2025-09-09",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "b4f05a5e0e19",
   "operator_display": "上新電機株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2809,20 +2621,19 @@
   "operator": "三菱UFJ信託銀行株式会社",
   "new_operator": "",
   "event_on": "2025-04-01",
-  "content": "設置者代表者",
   "review_from": "2025-09-09",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "なし",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "d801af0d66df",
   "operator_display": "三菱UFJ信託銀行株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "citizen_opinion",
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2834,20 +2645,18 @@
   "operator": "株式会社わたらせ温泉",
   "new_operator": "",
   "event_on": "2026-06-15",
-  "content": "⼩売業を⾏う者の氏名又は名称等",
   "review_from": "2027-01-12",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "eb2aa3ae5203",
   "operator_display": "株式会社わたらせ温泉",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2859,20 +2668,18 @@
   "operator": "イオンタウン株式会社",
   "new_operator": "",
   "event_on": "2026-03-01",
-  "content": "⼩売業を⾏う者の氏名又は名称等",
   "review_from": "2026-12-28",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "7d9a8b5a0497",
   "operator_display": "イオンタウン株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2884,20 +2691,18 @@
   "operator": "株式会社Joshin",
   "new_operator": "",
   "event_on": null,
-  "content": "設置者の名称及び代表者、⼩売業を⾏う者の名称及び代表者",
   "review_from": "2026-12-07",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "ed76f4458973",
   "operator_display": "株式会社Joshin",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2909,20 +2714,18 @@
   "operator": "株式会社Joshin",
   "new_operator": "",
   "event_on": null,
-  "content": "設置者の名称及び代表者、⼩売業を⾏う者の名称及び代表者",
   "review_from": "2026-12-07",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "1506e9888d2a",
   "operator_display": "株式会社Joshin",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2934,20 +2737,18 @@
   "operator": "株式会社Joshin",
   "new_operator": "",
   "event_on": null,
-  "content": "設置者の名称及び代表者、⼩売業を⾏う者の名称及び代表者",
   "review_from": "2026-12-07",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "b6825e4f0dc3",
   "operator_display": "株式会社Joshin",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2959,20 +2760,18 @@
   "operator": "株式会社Joshin",
   "new_operator": "",
   "event_on": null,
-  "content": "設置者の名称及び代表者、⼩売業を⾏う者の名称及び代表者",
   "review_from": "2026-12-07",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "47695695ed9d",
   "operator_display": "株式会社Joshin",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -2984,20 +2783,18 @@
   "operator": "大阪いずみ市民生活協同組合",
   "new_operator": "",
   "event_on": "2026-04-10",
-  "content": "大規模小売店舗の名称、小売業を行う者の氏名又は名称等",
   "review_from": "2026-11-30",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "5e8935c18da5",
   "operator_display": "大阪いずみ市民生活協同組合",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -3009,20 +2806,18 @@
   "operator": "三菱HCキャピタルエステートプラス株式会社",
   "new_operator": "",
   "event_on": "2026-04-01",
-  "content": "設置者の代表者",
   "review_from": "2026-10-26",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "08012b9ab643",
   "operator_display": "三菱HCキャピタルエステートプラス株式会社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  },
  {
   "article": "第6条第1項",
@@ -3034,19 +2829,17 @@
   "operator": "大阪府住宅供給公社",
   "new_operator": "",
   "event_on": "2026-04-01",
-  "content": "設置者、小売業を行う者の代表者",
   "review_from": "2026-09-22",
   "review_to": null,
-  "meeting": "",
-  "citizen_opinion": "",
-  "city_opinion": "",
-  "note": "",
   "docs": [],
   "source": "sakai-city",
   "key": "0b11fef0e6c1",
   "operator_display": "大阪府住宅供給公社",
   "operator_kind": "corp",
   "new_operator_display": "",
-  "new_operator_kind": "individual"
+  "new_operator_kind": "individual",
+  "genbun_otoshita": [
+   "content"
+  ]
  }
 ]
