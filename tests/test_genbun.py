@@ -191,7 +191,13 @@ class RefOkiba(unittest.TestCase):
 
     「作りが読む物」は名前の一覧で持たず、作りのコード（build_site.py と、それが読む common/ の部品）に
     書かれたファイル名から取る。作りが新しく読む物を足せば、ここも一緒に通る。
+    作りが読む物の出どころの紙（towns.json なら towns.meta.json。公の統計の出典・取った日）も置いてよい。
     """
+
+    @staticmethod
+    def demoto(fn, names):
+        # 作りが読む X.json の出どころの紙 X.meta.json か
+        return fn.endswith(".meta.json") and fn[: -len(".meta.json")] + ".json" in names
 
     def test_build_code_still_lists_its_inputs(self):
         names = tsukuri_ga_yomu()
@@ -205,9 +211,21 @@ class RefOkiba(unittest.TestCase):
         for dp, _, fs in os.walk(ref):
             for fn in fs:
                 rel = os.path.relpath(os.path.join(dp, fn), ref).replace(os.sep, "/")
-                if "/" in rel or fn not in names:
+                if "/" in rel or (fn not in names and not self.demoto(fn, names)):
                     extra.append(rel)
         self.assertEqual(sorted(extra), [], "data/ref/ に作りが読まない物がある（台帳は非公開の側へ）")
+
+    def test_meta_is_a_source_note_with_a_public_page(self):
+        # 出どころの紙には、公の配布元のページと取った日がある（台帳・作業の記録を .meta.json の名で置かせない）
+        names = tsukuri_ga_yomu()
+        ref = os.path.join(HERE, "data", "ref")
+        for fn in sorted(os.listdir(ref)):
+            if not self.demoto(fn, names):
+                continue
+            with open(os.path.join(ref, fn), encoding="utf-8") as f:
+                meta = json.load(f)
+            self.assertTrue(str(meta.get("page", "")).startswith("https://"), f"{fn} に配布元のページが無い")
+            self.assertTrue(meta.get("fetched_on"), f"{fn} に取った日が無い")
 
 
 if __name__ == "__main__":
