@@ -227,6 +227,21 @@ class RefOkiba(unittest.TestCase):
             self.assertTrue(str(meta.get("page", "")).startswith("https://"), f"{fn} に配布元のページが無い")
             self.assertTrue(meta.get("fetched_on"), f"{fn} に取った日が無い")
 
+    def test_meta_reads_as_utf8_without_replacement_chars(self):
+        # 出どころの紙は UTF-8 で読めて、化けの印（U+FFFD）を含まない。
+        # Shift_JIS のページを UTF-8 と決め打ちして読むと、文字が U+FFFD に化けたまま紙に残る（ref_jis.py の 2026-09-19 の直し）
+        ref = os.path.join(HERE, "data", "ref")
+        for fn in sorted(os.listdir(ref)):
+            if not fn.endswith(".meta.json"):
+                continue
+            with open(os.path.join(ref, fn), "rb") as f:
+                raw = f.read()
+            try:
+                text = raw.decode("utf-8")
+            except UnicodeDecodeError as e:
+                self.fail(f"{fn} が UTF-8 で読めない：{e}")
+            self.assertNotIn("�", text, f"{fn} に化けた文字（U+FFFD）がある")
+
 
 if __name__ == "__main__":
     unittest.main()
