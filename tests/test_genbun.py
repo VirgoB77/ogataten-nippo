@@ -168,6 +168,24 @@ class Kouhyou(unittest.TestCase):
         self.assertEqual(bad[:10], [], f"{len(bad)} 行（build_site.py で作り直してから commit する）")
 
 
+BUILD = ["build_site.py", os.path.join("common", "addr.py"), os.path.join("common", "privacy.py"),
+         os.path.join("common", "runday.py")]
+
+
+def tsukuri_ga_yomu():
+    """ページの作り（build_site.py と、それが読む common/ の部品）のコードに書かれたファイル名の集合。
+    data/ref/ に置いてよい物と、文書の案内で在るかを見る物は、ここから決める（test_privacy.py も使う）。"""
+    out = set()
+    for rel in BUILD:
+        with open(os.path.join(HERE, rel), encoding="utf-8") as f:
+            tree = ast.parse(f.read())
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Constant) and isinstance(node.value, str) and "." in node.value \
+                    and "/" not in node.value and len(node.value) < 80:
+                out.add(node.value)
+    return out
+
+
 class RefOkiba(unittest.TestCase):
     """data/ref/ に置いてよいのは、ページの作りが読む物だけ（運用の台帳・作業の記録は非公開の側に置く）。
 
@@ -175,27 +193,13 @@ class RefOkiba(unittest.TestCase):
     書かれたファイル名から取る。作りが新しく読む物を足せば、ここも一緒に通る。
     """
 
-    BUILD = ["build_site.py", os.path.join("common", "addr.py"), os.path.join("common", "privacy.py"),
-             os.path.join("common", "runday.py")]
-
-    def names_in_build_code(self):
-        out = set()
-        for rel in self.BUILD:
-            with open(os.path.join(HERE, rel), encoding="utf-8") as f:
-                tree = ast.parse(f.read())
-            for node in ast.walk(tree):
-                if isinstance(node, ast.Constant) and isinstance(node.value, str) and "." in node.value \
-                        and "/" not in node.value and len(node.value) < 80:
-                    out.add(node.value)
-        return out
-
     def test_build_code_still_lists_its_inputs(self):
-        names = self.names_in_build_code()
+        names = tsukuri_ga_yomu()
         self.assertIn("towns.json", names)
         self.assertIn("jis-codes.json", names)
 
     def test_data_ref_holds_only_build_inputs(self):
-        names = self.names_in_build_code()
+        names = tsukuri_ga_yomu()
         ref = os.path.join(HERE, "data", "ref")
         extra = []
         for dp, _, fs in os.walk(ref):
