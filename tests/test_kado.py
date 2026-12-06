@@ -1601,6 +1601,8 @@ class 公開情報の取得と事実データの利用(Oki):
             with self.subTest(c=c["肯定根拠番号"]):
                 self.assertEqual(kado.seishiki_jotai(c, True), "規約未確定")
 
+    @unittest.skipUnless(os.path.exists(os.path.join(HERE, "data", "ref", "torimoto-card.json")),
+                         "台帳は 2026-12-06 から公開のリポジトリに置かない（運営者の決め。docs/kyotsu-shiyo.md の「原文の欄を出さない取得元」・tests/test_genbun.py の RefOkiba）。台帳のある置き場で流す時だけ見る")
     def test_置き場のカードの3_4aの欄は決まった形(self):
         """置き場の data/ref/torimoto-card.json の 3.4a の欄を、決まった値だけで書いているか（A-3）。
         **未確認は空欄ではなく「未確認」で書く**（空欄と0を混ぜない）。値の中身が正しいかは見ない。"""

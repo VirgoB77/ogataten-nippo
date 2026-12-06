@@ -780,7 +780,14 @@ def test_文書が案内する参照先が実在するか():
     **予定と現在を混ぜない**（6節「「まだ無い」とも書かない」）。
     """
     import glob as _glob
+    import importlib.util as _iu
     MICHI = re.compile(r"data/ref/[A-Za-z0-9_.-]+\.(?:md|json)")
+    # 2026-12-06 から、ページの作りが読まない data/ref の物（運用の台帳・作業の記録・調べの紙・出典の紙）は公開のリポジトリに置かない（運営者の決め。docs/kyotsu-shiyo.md「原文の欄を出さない取得元」・tests/test_genbun.py の RefOkiba）。
+    # 文書の中のそれらへの案内は非公開の側を指すので、ここでは在るかを見ない。作りが読む物は名前の一覧で持たず、作りのコードから取る
+    _sp = _iu.spec_from_file_location("_test_genbun", os.path.join(HERE, "tests", "test_genbun.py"))
+    _tg = _iu.module_from_spec(_sp)
+    _sp.loader.exec_module(_tg)
+    tsukuri = _tg.tsukuri_ga_yomu()
     nai = []
     mita = 0
     docs = [os.path.join(HERE, "CLAUDE.md"), os.path.join(HERE, "README.md")]
@@ -793,6 +800,8 @@ def test_文書が案内する参照先が実在するか():
                 if "まだ無い" in ln and "<!--" in ln:
                     continue                      # これから作るもの
                 for m in MICHI.finditer(ln):
+                    if os.path.basename(m.group(0)) not in tsukuri:
+                        continue                  # 非公開の側の台帳・記録
                     mita += 1
                     if not os.path.exists(os.path.join(HERE, m.group(0))):
                         nai.append(f"{os.path.relpath(d, HERE)}:{i} {m.group(0)}")
@@ -882,17 +891,18 @@ def test_町丁目の一覧が読める形で在るか():
                     "**当てる相手と同じ形でないと当たらない**（common/addr.py の _clean）")
 
     # 出典が別ファイルに在るか。**在るか**だけを見る（中身の正しさは見ていない）
+    # 2026-12-06 から、ページの作りが読まない data/ref の物（運用の台帳・作業の記録・調べの紙・出典の紙）は公開のリポジトリに置かない（運営者の決め。docs/kyotsu-shiyo.md「原文の欄を出さない取得元」・tests/test_genbun.py の RefOkiba）。
+    # 出典の紙（towns.meta.json）は非公開の側にあるので、公開のリポジトリに在る時だけ中身を見る
     meta = os.path.join(HERE, "data", "ref", "towns.meta.json")
-    if not os.path.exists(meta):
-        raise AssertionError("towns.json は在るが towns.meta.json が無い。**出どころが追えない**")
-    with open(meta, encoding="utf-8") as f:
-        m = json.load(f)
-    for k in ("fetched_on", "source", "edition", "cities"):
-        if k not in m:
-            raise AssertionError(f"towns.meta.json に「{k}」が無い")
-    for code in ichiran:
-        if code not in m.get("cities", {}):
-            raise AssertionError(f"towns.json の {code} が towns.meta.json に無い")
+    if os.path.exists(meta):
+        with open(meta, encoding="utf-8") as f:
+            m = json.load(f)
+        for k in ("fetched_on", "source", "edition", "cities"):
+            if k not in m:
+                raise AssertionError(f"towns.meta.json に「{k}」が無い")
+        for code in ichiran:
+            if code not in m.get("cities", {}):
+                raise AssertionError(f"towns.json の {code} が towns.meta.json に無い")
 
     # **一覧が無い市では、従来どおり空になる。**
     moto = _towns_wo_sashikomu(ichiran)
@@ -7930,8 +7940,24 @@ def test_規約で止まった相手に停電の段が行かないか():
         if v["robots"] == v["kekka"]:
             raise AssertionError(f"{h} の robots と規約が同じ欄になっている")
 
-    # ③ 止めたことが記録に出る
-    md = tg.houkoku([], "2026-09-21", {})
+    # ③ 止めたことが記録に出る。
+    # 2026-12-06 から、ページの作りが読まない data/ref の物（運用の台帳・作業の記録・調べの紙・出典の紙）は公開のリポジトリに置かない（運営者の決め。docs/kyotsu-shiyo.md「原文の欄を出さない取得元」・tests/test_genbun.py の RefOkiba）。
+    # 1 段目の記録（teiden-recon.md）も非公開の側なので、止めた相手が「記録らしいリンク」に載った記録を一時に作って読ませる
+    import tempfile as _tf
+    from pathlib import Path as _P
+    moto_recon = tg.RECON
+    with _tf.TemporaryDirectory() as _d:
+        kari = _P(_d) / "teiden-recon.md"
+        kari.write_text(f"### https://{tome[0]}/\n\n    記録らしいリンク  1 本\n"
+                        f"    - 停電の記録  https://{tome[0]}/kiroku.html\n"
+                        "    速報らしいリンク  0 本\n", encoding="utf-8")
+        tg.RECON = kari
+        try:
+            if not tg.tometa():
+                raise AssertionError("作った 1 段目の記録から、止めた相手を読めていない")
+            md = tg.houkoku([], "2026-09-21", {})
+        finally:
+            tg.RECON = moto_recon
     if "規約で止まっている相手" not in md:
         raise AssertionError("止めた相手が記録に出ていない。**黙って0本にしない**")
     if "robots" not in md:
