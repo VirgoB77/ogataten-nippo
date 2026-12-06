@@ -100,9 +100,9 @@ class Otosu(unittest.TestCase):
 class Kouhyou(unittest.TestCase):
     """公開する物そのもので確かめる。"""
 
-    @classmethod
-    def setUpClass(cls):
-        cls.ids = genbun.dasanai_ids()
+    def setUp(self):
+        # 1 本だけ流しても準備されるように、クラスの準備（setUpClass）にしない
+        self.ids = genbun.dasanai_ids()
 
     def test_flag_is_set_on_at_least_one_source(self):
         self.assertTrue(self.ids, "sources.json に genbun_dasanai: true の取得元が無い")
